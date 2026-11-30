@@ -4,6 +4,10 @@
 
 [English](#english) | [Español](#español)
 
+[Download v1.0.0 / Descargar v1.0.0](https://github.com/SergiBaucells/MOZA-CS-Pro-Race-Relative/releases/download/v1.0.0/MOZA_CS_Pro_Race_Relative_v1.0.0.zip)
+
+![MOZA CS Pro dashboard in iRacing with the Super Formula SF23](moza-cs-pro-sf23.webp)
+
 ## English
 
 A community dashboard for the integrated screen of the MOZA CS Pro steering wheel, designed for iRacing. Tested by the author in the Ferrari 296 GT3 and Super Formula SF23, including persistence after restarting. Not yet independently tested on other installations.
