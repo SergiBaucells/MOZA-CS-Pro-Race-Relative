@@ -1,0 +1,4741 @@
+{
+    "actions": {
+    },
+    "binding": {
+    },
+    "borderStyle": {
+        "allBorders": 0,
+        "allCornerRadius": 0,
+        "borderColor": {
+            "color": "#00000000",
+            "type": "SOLID"
+        },
+        "bordersBottom": 0,
+        "bordersLeft": 0,
+        "bordersRight": 0,
+        "bordersTop": 0,
+        "radiusBottomLeft": 0,
+        "radiusBottomRight": 0,
+        "radiusTopLeft": 0,
+        "radiusTopRight": 0
+    },
+    "children": [
+        {
+            "actions": {
+            },
+            "binding": {
+            },
+            "borderStyle": {
+                "allBorders": 0,
+                "allCornerRadius": 0,
+                "borderColor": {
+                    "color": "#00000000",
+                    "type": "SOLID"
+                },
+                "bordersBottom": 0,
+                "bordersLeft": 0,
+                "bordersRight": 0,
+                "bordersTop": 0,
+                "radiusBottomLeft": 0,
+                "radiusBottomRight": 0,
+                "radiusTopLeft": 0,
+                "radiusTopRight": 0
+            },
+            "children": [
+                {
+                    "actions": {
+                    },
+                    "binding": {
+                    },
+                    "borderStyle": {
+                        "allBorders": 1,
+                        "allCornerRadius": 5,
+                        "borderColor": {
+                            "color": "#2B3747",
+                            "type": "SOLID"
+                        },
+                        "bordersBottom": 1,
+                        "bordersLeft": 1,
+                        "bordersRight": 1,
+                        "bordersTop": 1,
+                        "radiusBottomLeft": 5,
+                        "radiusBottomRight": 5,
+                        "radiusTopLeft": 5,
+                        "radiusTopRight": 5
+                    },
+                    "children": [
+                    ],
+                    "effect": {
+                        "blinkDelay": 250,
+                        "blinkEnabled": false,
+                        "blurRadius": 0,
+                        "gravitySensorEnabled": false,
+                        "innerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#FFFFFF",
+                                "type": "SOLID"
+                            },
+                            "size": 0
+                        },
+                        "opacity": 100,
+                        "outerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#00000000",
+                                "type": "SOLID"
+                            },
+                            "depth": 0,
+                            "direction": 0
+                        },
+                        "rotation": 0
+                    },
+                    "general": {
+                        "backgroundColor": {
+                            "color": "#151D28",
+                            "type": "SOLID"
+                        },
+                        "borderColor": {
+                            "color": "#2B3747",
+                            "type": "SOLID"
+                        },
+                        "borderRadius": 5,
+                        "borderWidth": 1,
+                        "height": 33,
+                        "locked": false,
+                        "visible": true,
+                        "width": 768,
+                        "x": 6,
+                        "y": 5
+                    },
+                    "id": 2,
+                    "macros": {
+                    },
+                    "name": "Header",
+                    "plugins": [
+                    ],
+                    "type": "Rectangle.qml"
+                },
+                {
+                    "actions": {
+                    },
+                    "binding": {
+                        "text.text": {
+                            "methods": [
+                                "Telemetry.get(\"v1/gameData/CurrentPos\").value",
+                                "((r)=>{if(!(r!==null && r!==undefined && r!==\"\" && isFinite(Number(r))) || Number(r)<1 || Number(r)>255) return \"P --\"; return \"P \"+Number(r).toFixed(0)+\"\";})(_result)"
+                            ],
+                            "type": "METHOD_CHAINING"
+                        }
+                    },
+                    "borderStyle": {
+                        "allBorders": 0,
+                        "allCornerRadius": 0,
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "bordersBottom": 0,
+                        "bordersLeft": 0,
+                        "bordersRight": 0,
+                        "bordersTop": 0,
+                        "radiusBottomLeft": 0,
+                        "radiusBottomRight": 0,
+                        "radiusTopLeft": 0,
+                        "radiusTopRight": 0
+                    },
+                    "children": [
+                    ],
+                    "effect": {
+                        "blinkDelay": 250,
+                        "blinkEnabled": false,
+                        "blurRadius": 0,
+                        "gravitySensorEnabled": false,
+                        "opacity": 100,
+                        "outerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#00000000",
+                                "type": "SOLID"
+                            },
+                            "depth": 0,
+                            "direction": 0
+                        },
+                        "rotation": 0
+                    },
+                    "general": {
+                        "backgroundColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderRadius": 0,
+                        "borderWidth": 0,
+                        "height": 29,
+                        "locked": false,
+                        "visible": true,
+                        "width": 90,
+                        "x": 9,
+                        "y": 7
+                    },
+                    "id": 3,
+                    "macros": {
+                    },
+                    "name": "Position",
+                    "plugins": [
+                    ],
+                    "text": {
+                        "fontColor": {
+                            "color": "#63D7FF",
+                            "type": "SOLID"
+                        },
+                        "fontFamily": "Manrope3",
+                        "fontSize": 23,
+                        "fontWeight": 700,
+                        "horizontalAlignment": "AlignCenter",
+                        "paddingBottom": 0,
+                        "paddingLeft": 0,
+                        "paddingRight": 0,
+                        "paddingTop": 0,
+                        "text": "P --",
+                        "verticalAlignment": "AlignCenter",
+                        "wrapText": false
+                    },
+                    "textEffect": {
+                        "shadowBlur": 0,
+                        "shadowColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "shadowDepth": 0,
+                        "shadowDirection": 0
+                    },
+                    "type": "Text.qml"
+                },
+                {
+                    "actions": {
+                    },
+                    "binding": {
+                    },
+                    "borderStyle": {
+                        "allBorders": 0,
+                        "allCornerRadius": 0,
+                        "borderColor": {
+                            "color": "#2B3747",
+                            "type": "SOLID"
+                        },
+                        "bordersBottom": 0,
+                        "bordersLeft": 0,
+                        "bordersRight": 0,
+                        "bordersTop": 0,
+                        "radiusBottomLeft": 0,
+                        "radiusBottomRight": 0,
+                        "radiusTopLeft": 0,
+                        "radiusTopRight": 0
+                    },
+                    "children": [
+                    ],
+                    "effect": {
+                        "blinkDelay": 250,
+                        "blinkEnabled": false,
+                        "blurRadius": 0,
+                        "gravitySensorEnabled": false,
+                        "innerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#FFFFFF",
+                                "type": "SOLID"
+                            },
+                            "size": 0
+                        },
+                        "opacity": 100,
+                        "outerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#00000000",
+                                "type": "SOLID"
+                            },
+                            "depth": 0,
+                            "direction": 0
+                        },
+                        "rotation": 0
+                    },
+                    "general": {
+                        "backgroundColor": {
+                            "color": "#2B3747",
+                            "type": "SOLID"
+                        },
+                        "borderColor": {
+                            "color": "#2B3747",
+                            "type": "SOLID"
+                        },
+                        "borderRadius": 0,
+                        "borderWidth": 0,
+                        "height": 19,
+                        "locked": false,
+                        "visible": true,
+                        "width": 1,
+                        "x": 101,
+                        "y": 12
+                    },
+                    "id": 4,
+                    "macros": {
+                    },
+                    "name": "Divider 1",
+                    "plugins": [
+                    ],
+                    "type": "Rectangle.qml"
+                },
+                {
+                    "actions": {
+                    },
+                    "binding": {
+                        "text.text": {
+                            "methods": [
+                                "Telemetry.get(\"v1/gameData/CurrentLap\").value",
+                                "((r)=>{if(!(r!==null && r!==undefined && r!==\"\" && isFinite(Number(r))) || Number(r)<1 || Number(r)>255) return \"LAP --\"; return \"LAP \"+Number(r).toFixed(0)+\"\";})(_result)"
+                            ],
+                            "type": "METHOD_CHAINING"
+                        }
+                    },
+                    "borderStyle": {
+                        "allBorders": 0,
+                        "allCornerRadius": 0,
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "bordersBottom": 0,
+                        "bordersLeft": 0,
+                        "bordersRight": 0,
+                        "bordersTop": 0,
+                        "radiusBottomLeft": 0,
+                        "radiusBottomRight": 0,
+                        "radiusTopLeft": 0,
+                        "radiusTopRight": 0
+                    },
+                    "children": [
+                    ],
+                    "effect": {
+                        "blinkDelay": 250,
+                        "blinkEnabled": false,
+                        "blurRadius": 0,
+                        "gravitySensorEnabled": false,
+                        "opacity": 100,
+                        "outerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#00000000",
+                                "type": "SOLID"
+                            },
+                            "depth": 0,
+                            "direction": 0
+                        },
+                        "rotation": 0
+                    },
+                    "general": {
+                        "backgroundColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderRadius": 0,
+                        "borderWidth": 0,
+                        "height": 29,
+                        "locked": false,
+                        "visible": true,
+                        "width": 103,
+                        "x": 105,
+                        "y": 7
+                    },
+                    "id": 5,
+                    "macros": {
+                    },
+                    "name": "Lap",
+                    "plugins": [
+                    ],
+                    "text": {
+                        "fontColor": {
+                            "color": "#F5F7FA",
+                            "type": "SOLID"
+                        },
+                        "fontFamily": "Manrope3",
+                        "fontSize": 18,
+                        "fontWeight": 700,
+                        "horizontalAlignment": "AlignCenter",
+                        "paddingBottom": 0,
+                        "paddingLeft": 0,
+                        "paddingRight": 0,
+                        "paddingTop": 0,
+                        "text": "LAP --",
+                        "verticalAlignment": "AlignCenter",
+                        "wrapText": false
+                    },
+                    "textEffect": {
+                        "shadowBlur": 0,
+                        "shadowColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "shadowDepth": 0,
+                        "shadowDirection": 0
+                    },
+                    "type": "Text.qml"
+                },
+                {
+                    "actions": {
+                    },
+                    "binding": {
+                    },
+                    "borderStyle": {
+                        "allBorders": 0,
+                        "allCornerRadius": 0,
+                        "borderColor": {
+                            "color": "#2B3747",
+                            "type": "SOLID"
+                        },
+                        "bordersBottom": 0,
+                        "bordersLeft": 0,
+                        "bordersRight": 0,
+                        "bordersTop": 0,
+                        "radiusBottomLeft": 0,
+                        "radiusBottomRight": 0,
+                        "radiusTopLeft": 0,
+                        "radiusTopRight": 0
+                    },
+                    "children": [
+                    ],
+                    "effect": {
+                        "blinkDelay": 250,
+                        "blinkEnabled": false,
+                        "blurRadius": 0,
+                        "gravitySensorEnabled": false,
+                        "innerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#FFFFFF",
+                                "type": "SOLID"
+                            },
+                            "size": 0
+                        },
+                        "opacity": 100,
+                        "outerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#00000000",
+                                "type": "SOLID"
+                            },
+                            "depth": 0,
+                            "direction": 0
+                        },
+                        "rotation": 0
+                    },
+                    "general": {
+                        "backgroundColor": {
+                            "color": "#2B3747",
+                            "type": "SOLID"
+                        },
+                        "borderColor": {
+                            "color": "#2B3747",
+                            "type": "SOLID"
+                        },
+                        "borderRadius": 0,
+                        "borderWidth": 0,
+                        "height": 19,
+                        "locked": false,
+                        "visible": true,
+                        "width": 1,
+                        "x": 211,
+                        "y": 12
+                    },
+                    "id": 6,
+                    "macros": {
+                    },
+                    "name": "Divider 2",
+                    "plugins": [
+                    ],
+                    "type": "Rectangle.qml"
+                },
+                {
+                    "actions": {
+                    },
+                    "binding": {
+                    },
+                    "borderStyle": {
+                        "allBorders": 0,
+                        "allCornerRadius": 0,
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "bordersBottom": 0,
+                        "bordersLeft": 0,
+                        "bordersRight": 0,
+                        "bordersTop": 0,
+                        "radiusBottomLeft": 0,
+                        "radiusBottomRight": 0,
+                        "radiusTopLeft": 0,
+                        "radiusTopRight": 0
+                    },
+                    "children": [
+                    ],
+                    "effect": {
+                        "blinkDelay": 250,
+                        "blinkEnabled": false,
+                        "blurRadius": 0,
+                        "gravitySensorEnabled": false,
+                        "opacity": 100,
+                        "outerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#00000000",
+                                "type": "SOLID"
+                            },
+                            "depth": 0,
+                            "direction": 0
+                        },
+                        "rotation": 0
+                    },
+                    "general": {
+                        "backgroundColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderRadius": 0,
+                        "borderWidth": 0,
+                        "height": 29,
+                        "locked": false,
+                        "visible": true,
+                        "width": 58,
+                        "x": 218,
+                        "y": 7
+                    },
+                    "id": 7,
+                    "macros": {
+                    },
+                    "name": "Delta label",
+                    "plugins": [
+                    ],
+                    "text": {
+                        "fontColor": {
+                            "color": "#A1AFBF",
+                            "type": "SOLID"
+                        },
+                        "fontFamily": "Manrope3",
+                        "fontSize": 12,
+                        "fontWeight": 800,
+                        "horizontalAlignment": "AlignCenter",
+                        "paddingBottom": 0,
+                        "paddingLeft": 0,
+                        "paddingRight": 0,
+                        "paddingTop": 0,
+                        "text": "DELTA",
+                        "verticalAlignment": "AlignCenter",
+                        "wrapText": false
+                    },
+                    "textEffect": {
+                        "shadowBlur": 0,
+                        "shadowColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "shadowDepth": 0,
+                        "shadowDirection": 0
+                    },
+                    "type": "Text.qml"
+                },
+                {
+                    "actions": {
+                    },
+                    "binding": {
+                        "text.fontColor": {
+                            "methods": [
+                                "Telemetry.get(\"v1/gameData/GAP\").value",
+                                "((r)=>{if(!(r!==null && r!==undefined && r!==\"\" && isFinite(Number(r))) || Math.abs(Number(r))>999) return \"#A1AFBF\"; return Number(r)<0?\"#65E4A1\":Number(r)>0?\"#FF6979\":\"#F5F7FA\";})(_result)"
+                            ],
+                            "type": "METHOD_CHAINING"
+                        },
+                        "text.text": {
+                            "methods": [
+                                "Telemetry.get(\"v1/gameData/GAP\").value",
+                                "((r)=>{if(!(r!==null && r!==undefined && r!==\"\" && isFinite(Number(r))) || Math.abs(Number(r))>999) return \"--.---\"; var n=Number(r); return (n>=0?\"+\":\"-\")+Math.abs(n).toFixed(3);})(_result)"
+                            ],
+                            "type": "METHOD_CHAINING"
+                        }
+                    },
+                    "borderStyle": {
+                        "allBorders": 0,
+                        "allCornerRadius": 0,
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "bordersBottom": 0,
+                        "bordersLeft": 0,
+                        "bordersRight": 0,
+                        "bordersTop": 0,
+                        "radiusBottomLeft": 0,
+                        "radiusBottomRight": 0,
+                        "radiusTopLeft": 0,
+                        "radiusTopRight": 0
+                    },
+                    "children": [
+                    ],
+                    "effect": {
+                        "blinkDelay": 250,
+                        "blinkEnabled": false,
+                        "blurRadius": 0,
+                        "gravitySensorEnabled": false,
+                        "opacity": 100,
+                        "outerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#00000000",
+                                "type": "SOLID"
+                            },
+                            "depth": 0,
+                            "direction": 0
+                        },
+                        "rotation": 0
+                    },
+                    "general": {
+                        "backgroundColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderRadius": 0,
+                        "borderWidth": 0,
+                        "height": 29,
+                        "locked": false,
+                        "visible": true,
+                        "width": 118,
+                        "x": 275,
+                        "y": 7
+                    },
+                    "id": 8,
+                    "macros": {
+                    },
+                    "name": "Live delta",
+                    "plugins": [
+                    ],
+                    "text": {
+                        "fontColor": {
+                            "color": "#F5F7FA",
+                            "type": "SOLID"
+                        },
+                        "fontFamily": "Manrope3",
+                        "fontSize": 24,
+                        "fontWeight": 700,
+                        "horizontalAlignment": "AlignCenter",
+                        "paddingBottom": 0,
+                        "paddingLeft": 0,
+                        "paddingRight": 0,
+                        "paddingTop": 0,
+                        "text": "--.---",
+                        "verticalAlignment": "AlignCenter",
+                        "wrapText": false
+                    },
+                    "textEffect": {
+                        "shadowBlur": 0,
+                        "shadowColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "shadowDepth": 0,
+                        "shadowDirection": 0
+                    },
+                    "type": "Text.qml"
+                },
+                {
+                    "actions": {
+                    },
+                    "binding": {
+                    },
+                    "borderStyle": {
+                        "allBorders": 0,
+                        "allCornerRadius": 0,
+                        "borderColor": {
+                            "color": "#2B3747",
+                            "type": "SOLID"
+                        },
+                        "bordersBottom": 0,
+                        "bordersLeft": 0,
+                        "bordersRight": 0,
+                        "bordersTop": 0,
+                        "radiusBottomLeft": 0,
+                        "radiusBottomRight": 0,
+                        "radiusTopLeft": 0,
+                        "radiusTopRight": 0
+                    },
+                    "children": [
+                    ],
+                    "effect": {
+                        "blinkDelay": 250,
+                        "blinkEnabled": false,
+                        "blurRadius": 0,
+                        "gravitySensorEnabled": false,
+                        "innerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#FFFFFF",
+                                "type": "SOLID"
+                            },
+                            "size": 0
+                        },
+                        "opacity": 100,
+                        "outerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#00000000",
+                                "type": "SOLID"
+                            },
+                            "depth": 0,
+                            "direction": 0
+                        },
+                        "rotation": 0
+                    },
+                    "general": {
+                        "backgroundColor": {
+                            "color": "#2B3747",
+                            "type": "SOLID"
+                        },
+                        "borderColor": {
+                            "color": "#2B3747",
+                            "type": "SOLID"
+                        },
+                        "borderRadius": 0,
+                        "borderWidth": 0,
+                        "height": 19,
+                        "locked": false,
+                        "visible": true,
+                        "width": 1,
+                        "x": 396,
+                        "y": 12
+                    },
+                    "id": 9,
+                    "macros": {
+                    },
+                    "name": "Divider 3",
+                    "plugins": [
+                    ],
+                    "type": "Rectangle.qml"
+                },
+                {
+                    "actions": {
+                    },
+                    "binding": {
+                        "text.text": {
+                            "methods": [
+                                "Telemetry.get(\"v1/gameData/GreenFlag\").value",
+                                "((r)=>{return Number(r)===1 ? \"GREEN\" : \"\";})(_result)"
+                            ],
+                            "type": "METHOD_CHAINING"
+                        }
+                    },
+                    "borderStyle": {
+                        "allBorders": 0,
+                        "allCornerRadius": 0,
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "bordersBottom": 0,
+                        "bordersLeft": 0,
+                        "bordersRight": 0,
+                        "bordersTop": 0,
+                        "radiusBottomLeft": 0,
+                        "radiusBottomRight": 0,
+                        "radiusTopLeft": 0,
+                        "radiusTopRight": 0
+                    },
+                    "children": [
+                    ],
+                    "effect": {
+                        "blinkDelay": 250,
+                        "blinkEnabled": false,
+                        "blurRadius": 0,
+                        "gravitySensorEnabled": false,
+                        "opacity": 100,
+                        "outerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#00000000",
+                                "type": "SOLID"
+                            },
+                            "depth": 0,
+                            "direction": 0
+                        },
+                        "rotation": 0
+                    },
+                    "general": {
+                        "backgroundColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderRadius": 0,
+                        "borderWidth": 0,
+                        "height": 29,
+                        "locked": false,
+                        "visible": true,
+                        "width": 60,
+                        "x": 400,
+                        "y": 7
+                    },
+                    "id": 10,
+                    "macros": {
+                    },
+                    "name": "Flag GREEN",
+                    "plugins": [
+                    ],
+                    "text": {
+                        "fontColor": {
+                            "color": "#65E4A1",
+                            "type": "SOLID"
+                        },
+                        "fontFamily": "Manrope3",
+                        "fontSize": 13,
+                        "fontWeight": 800,
+                        "horizontalAlignment": "AlignCenter",
+                        "paddingBottom": 0,
+                        "paddingLeft": 0,
+                        "paddingRight": 0,
+                        "paddingTop": 0,
+                        "text": "",
+                        "verticalAlignment": "AlignCenter",
+                        "wrapText": false
+                    },
+                    "textEffect": {
+                        "shadowBlur": 0,
+                        "shadowColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "shadowDepth": 0,
+                        "shadowDirection": 0
+                    },
+                    "type": "Text.qml"
+                },
+                {
+                    "actions": {
+                    },
+                    "binding": {
+                        "text.text": {
+                            "methods": [
+                                "Telemetry.get(\"v1/gameData/YellowFlag\").value",
+                                "((r)=>{return Number(r)===1 ? \"YELLOW\" : \"\";})(_result)"
+                            ],
+                            "type": "METHOD_CHAINING"
+                        }
+                    },
+                    "borderStyle": {
+                        "allBorders": 0,
+                        "allCornerRadius": 0,
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "bordersBottom": 0,
+                        "bordersLeft": 0,
+                        "bordersRight": 0,
+                        "bordersTop": 0,
+                        "radiusBottomLeft": 0,
+                        "radiusBottomRight": 0,
+                        "radiusTopLeft": 0,
+                        "radiusTopRight": 0
+                    },
+                    "children": [
+                    ],
+                    "effect": {
+                        "blinkDelay": 250,
+                        "blinkEnabled": false,
+                        "blurRadius": 0,
+                        "gravitySensorEnabled": false,
+                        "opacity": 100,
+                        "outerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#00000000",
+                                "type": "SOLID"
+                            },
+                            "depth": 0,
+                            "direction": 0
+                        },
+                        "rotation": 0
+                    },
+                    "general": {
+                        "backgroundColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderRadius": 0,
+                        "borderWidth": 0,
+                        "height": 29,
+                        "locked": false,
+                        "visible": true,
+                        "width": 60,
+                        "x": 462,
+                        "y": 7
+                    },
+                    "id": 11,
+                    "macros": {
+                    },
+                    "name": "Flag YELLOW",
+                    "plugins": [
+                    ],
+                    "text": {
+                        "fontColor": {
+                            "color": "#FFD366",
+                            "type": "SOLID"
+                        },
+                        "fontFamily": "Manrope3",
+                        "fontSize": 13,
+                        "fontWeight": 800,
+                        "horizontalAlignment": "AlignCenter",
+                        "paddingBottom": 0,
+                        "paddingLeft": 0,
+                        "paddingRight": 0,
+                        "paddingTop": 0,
+                        "text": "",
+                        "verticalAlignment": "AlignCenter",
+                        "wrapText": false
+                    },
+                    "textEffect": {
+                        "shadowBlur": 0,
+                        "shadowColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "shadowDepth": 0,
+                        "shadowDirection": 0
+                    },
+                    "type": "Text.qml"
+                },
+                {
+                    "actions": {
+                    },
+                    "binding": {
+                        "text.text": {
+                            "methods": [
+                                "Telemetry.get(\"v1/gameData/BlueFlag\").value",
+                                "((r)=>{return Number(r)===1 ? \"BLUE\" : \"\";})(_result)"
+                            ],
+                            "type": "METHOD_CHAINING"
+                        }
+                    },
+                    "borderStyle": {
+                        "allBorders": 0,
+                        "allCornerRadius": 0,
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "bordersBottom": 0,
+                        "bordersLeft": 0,
+                        "bordersRight": 0,
+                        "bordersTop": 0,
+                        "radiusBottomLeft": 0,
+                        "radiusBottomRight": 0,
+                        "radiusTopLeft": 0,
+                        "radiusTopRight": 0
+                    },
+                    "children": [
+                    ],
+                    "effect": {
+                        "blinkDelay": 250,
+                        "blinkEnabled": false,
+                        "blurRadius": 0,
+                        "gravitySensorEnabled": false,
+                        "opacity": 100,
+                        "outerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#00000000",
+                                "type": "SOLID"
+                            },
+                            "depth": 0,
+                            "direction": 0
+                        },
+                        "rotation": 0
+                    },
+                    "general": {
+                        "backgroundColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderRadius": 0,
+                        "borderWidth": 0,
+                        "height": 29,
+                        "locked": false,
+                        "visible": true,
+                        "width": 60,
+                        "x": 524,
+                        "y": 7
+                    },
+                    "id": 12,
+                    "macros": {
+                    },
+                    "name": "Flag BLUE",
+                    "plugins": [
+                    ],
+                    "text": {
+                        "fontColor": {
+                            "color": "#63D7FF",
+                            "type": "SOLID"
+                        },
+                        "fontFamily": "Manrope3",
+                        "fontSize": 13,
+                        "fontWeight": 800,
+                        "horizontalAlignment": "AlignCenter",
+                        "paddingBottom": 0,
+                        "paddingLeft": 0,
+                        "paddingRight": 0,
+                        "paddingTop": 0,
+                        "text": "",
+                        "verticalAlignment": "AlignCenter",
+                        "wrapText": false
+                    },
+                    "textEffect": {
+                        "shadowBlur": 0,
+                        "shadowColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "shadowDepth": 0,
+                        "shadowDirection": 0
+                    },
+                    "type": "Text.qml"
+                },
+                {
+                    "actions": {
+                    },
+                    "binding": {
+                        "text.text": {
+                            "methods": [
+                                "Telemetry.get(\"v1/gameData/RedFlag\").value",
+                                "((r)=>{return Number(r)===1 ? \"RED\" : \"\";})(_result)"
+                            ],
+                            "type": "METHOD_CHAINING"
+                        }
+                    },
+                    "borderStyle": {
+                        "allBorders": 0,
+                        "allCornerRadius": 0,
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "bordersBottom": 0,
+                        "bordersLeft": 0,
+                        "bordersRight": 0,
+                        "bordersTop": 0,
+                        "radiusBottomLeft": 0,
+                        "radiusBottomRight": 0,
+                        "radiusTopLeft": 0,
+                        "radiusTopRight": 0
+                    },
+                    "children": [
+                    ],
+                    "effect": {
+                        "blinkDelay": 250,
+                        "blinkEnabled": false,
+                        "blurRadius": 0,
+                        "gravitySensorEnabled": false,
+                        "opacity": 100,
+                        "outerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#00000000",
+                                "type": "SOLID"
+                            },
+                            "depth": 0,
+                            "direction": 0
+                        },
+                        "rotation": 0
+                    },
+                    "general": {
+                        "backgroundColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderRadius": 0,
+                        "borderWidth": 0,
+                        "height": 29,
+                        "locked": false,
+                        "visible": true,
+                        "width": 60,
+                        "x": 586,
+                        "y": 7
+                    },
+                    "id": 13,
+                    "macros": {
+                    },
+                    "name": "Flag RED",
+                    "plugins": [
+                    ],
+                    "text": {
+                        "fontColor": {
+                            "color": "#FF6979",
+                            "type": "SOLID"
+                        },
+                        "fontFamily": "Manrope3",
+                        "fontSize": 13,
+                        "fontWeight": 800,
+                        "horizontalAlignment": "AlignCenter",
+                        "paddingBottom": 0,
+                        "paddingLeft": 0,
+                        "paddingRight": 0,
+                        "paddingTop": 0,
+                        "text": "",
+                        "verticalAlignment": "AlignCenter",
+                        "wrapText": false
+                    },
+                    "textEffect": {
+                        "shadowBlur": 0,
+                        "shadowColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "shadowDepth": 0,
+                        "shadowDirection": 0
+                    },
+                    "type": "Text.qml"
+                },
+                {
+                    "actions": {
+                    },
+                    "binding": {
+                        "text.text": {
+                            "methods": [
+                                "Telemetry.get(\"v1/gameData/Flag_Black\").value",
+                                "((r)=>{return Number(r)===1 ? \"BLACK\" : \"\";})(_result)"
+                            ],
+                            "type": "METHOD_CHAINING"
+                        }
+                    },
+                    "borderStyle": {
+                        "allBorders": 0,
+                        "allCornerRadius": 0,
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "bordersBottom": 0,
+                        "bordersLeft": 0,
+                        "bordersRight": 0,
+                        "bordersTop": 0,
+                        "radiusBottomLeft": 0,
+                        "radiusBottomRight": 0,
+                        "radiusTopLeft": 0,
+                        "radiusTopRight": 0
+                    },
+                    "children": [
+                    ],
+                    "effect": {
+                        "blinkDelay": 250,
+                        "blinkEnabled": false,
+                        "blurRadius": 0,
+                        "gravitySensorEnabled": false,
+                        "opacity": 100,
+                        "outerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#00000000",
+                                "type": "SOLID"
+                            },
+                            "depth": 0,
+                            "direction": 0
+                        },
+                        "rotation": 0
+                    },
+                    "general": {
+                        "backgroundColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderRadius": 0,
+                        "borderWidth": 0,
+                        "height": 29,
+                        "locked": false,
+                        "visible": true,
+                        "width": 60,
+                        "x": 648,
+                        "y": 7
+                    },
+                    "id": 14,
+                    "macros": {
+                    },
+                    "name": "Flag BLACK",
+                    "plugins": [
+                    ],
+                    "text": {
+                        "fontColor": {
+                            "color": "#F5F7FA",
+                            "type": "SOLID"
+                        },
+                        "fontFamily": "Manrope3",
+                        "fontSize": 13,
+                        "fontWeight": 800,
+                        "horizontalAlignment": "AlignCenter",
+                        "paddingBottom": 0,
+                        "paddingLeft": 0,
+                        "paddingRight": 0,
+                        "paddingTop": 0,
+                        "text": "",
+                        "verticalAlignment": "AlignCenter",
+                        "wrapText": false
+                    },
+                    "textEffect": {
+                        "shadowBlur": 0,
+                        "shadowColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "shadowDepth": 0,
+                        "shadowDirection": 0
+                    },
+                    "type": "Text.qml"
+                },
+                {
+                    "actions": {
+                    },
+                    "binding": {
+                        "text.text": {
+                            "methods": [
+                                "Telemetry.get(\"v1/gameData/Flag_Checkered\").value",
+                                "((r)=>{return Number(r)===1 ? \"FINISH\" : \"\";})(_result)"
+                            ],
+                            "type": "METHOD_CHAINING"
+                        }
+                    },
+                    "borderStyle": {
+                        "allBorders": 0,
+                        "allCornerRadius": 0,
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "bordersBottom": 0,
+                        "bordersLeft": 0,
+                        "bordersRight": 0,
+                        "bordersTop": 0,
+                        "radiusBottomLeft": 0,
+                        "radiusBottomRight": 0,
+                        "radiusTopLeft": 0,
+                        "radiusTopRight": 0
+                    },
+                    "children": [
+                    ],
+                    "effect": {
+                        "blinkDelay": 250,
+                        "blinkEnabled": false,
+                        "blurRadius": 0,
+                        "gravitySensorEnabled": false,
+                        "opacity": 100,
+                        "outerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#00000000",
+                                "type": "SOLID"
+                            },
+                            "depth": 0,
+                            "direction": 0
+                        },
+                        "rotation": 0
+                    },
+                    "general": {
+                        "backgroundColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderRadius": 0,
+                        "borderWidth": 0,
+                        "height": 29,
+                        "locked": false,
+                        "visible": true,
+                        "width": 60,
+                        "x": 710,
+                        "y": 7
+                    },
+                    "id": 15,
+                    "macros": {
+                    },
+                    "name": "Flag FINISH",
+                    "plugins": [
+                    ],
+                    "text": {
+                        "fontColor": {
+                            "color": "#F5F7FA",
+                            "type": "SOLID"
+                        },
+                        "fontFamily": "Manrope3",
+                        "fontSize": 13,
+                        "fontWeight": 800,
+                        "horizontalAlignment": "AlignCenter",
+                        "paddingBottom": 0,
+                        "paddingLeft": 0,
+                        "paddingRight": 0,
+                        "paddingTop": 0,
+                        "text": "",
+                        "verticalAlignment": "AlignCenter",
+                        "wrapText": false
+                    },
+                    "textEffect": {
+                        "shadowBlur": 0,
+                        "shadowColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "shadowDepth": 0,
+                        "shadowDirection": 0
+                    },
+                    "type": "Text.qml"
+                },
+                {
+                    "actions": {
+                    },
+                    "binding": {
+                        "general.backgroundColor": {
+                            "methods": [
+                                "Telemetry.get(\"v1/gameData/PitLimiter\").value",
+                                "((r)=>{return Number(r)===1 ? \"#123B58\" : \"#151D28\";})(_result)"
+                            ],
+                            "type": "METHOD_CHAINING"
+                        }
+                    },
+                    "borderStyle": {
+                        "allBorders": 1,
+                        "allCornerRadius": 7,
+                        "borderColor": {
+                            "color": "#2B3747",
+                            "type": "SOLID"
+                        },
+                        "bordersBottom": 1,
+                        "bordersLeft": 1,
+                        "bordersRight": 1,
+                        "bordersTop": 1,
+                        "radiusBottomLeft": 7,
+                        "radiusBottomRight": 7,
+                        "radiusTopLeft": 7,
+                        "radiusTopRight": 7
+                    },
+                    "children": [
+                    ],
+                    "effect": {
+                        "blinkDelay": 250,
+                        "blinkEnabled": false,
+                        "blurRadius": 0,
+                        "gravitySensorEnabled": false,
+                        "innerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#FFFFFF",
+                                "type": "SOLID"
+                            },
+                            "size": 0
+                        },
+                        "opacity": 100,
+                        "outerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#00000000",
+                                "type": "SOLID"
+                            },
+                            "depth": 0,
+                            "direction": 0
+                        },
+                        "rotation": 0
+                    },
+                    "general": {
+                        "backgroundColor": {
+                            "color": "#151D28",
+                            "type": "SOLID"
+                        },
+                        "borderColor": {
+                            "color": "#2B3747",
+                            "type": "SOLID"
+                        },
+                        "borderRadius": 7,
+                        "borderWidth": 1,
+                        "height": 125,
+                        "locked": false,
+                        "visible": true,
+                        "width": 241,
+                        "x": 6,
+                        "y": 44
+                    },
+                    "id": 16,
+                    "macros": {
+                    },
+                    "name": "Speed panel",
+                    "plugins": [
+                    ],
+                    "type": "Rectangle.qml"
+                },
+                {
+                    "actions": {
+                    },
+                    "binding": {
+                        "text.text": {
+                            "methods": [
+                                "Telemetry.get(\"v1/gameData/PitLimiter\").value",
+                                "((r)=>{return Number(r)===1 ? \"PIT LIMITER ON\" : \"SPEED  KM/H\";})(_result)"
+                            ],
+                            "type": "METHOD_CHAINING"
+                        }
+                    },
+                    "borderStyle": {
+                        "allBorders": 0,
+                        "allCornerRadius": 0,
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "bordersBottom": 0,
+                        "bordersLeft": 0,
+                        "bordersRight": 0,
+                        "bordersTop": 0,
+                        "radiusBottomLeft": 0,
+                        "radiusBottomRight": 0,
+                        "radiusTopLeft": 0,
+                        "radiusTopRight": 0
+                    },
+                    "children": [
+                    ],
+                    "effect": {
+                        "blinkDelay": 250,
+                        "blinkEnabled": false,
+                        "blurRadius": 0,
+                        "gravitySensorEnabled": false,
+                        "opacity": 100,
+                        "outerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#00000000",
+                                "type": "SOLID"
+                            },
+                            "depth": 0,
+                            "direction": 0
+                        },
+                        "rotation": 0
+                    },
+                    "general": {
+                        "backgroundColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderRadius": 0,
+                        "borderWidth": 0,
+                        "height": 26,
+                        "locked": false,
+                        "visible": true,
+                        "width": 229,
+                        "x": 12,
+                        "y": 48
+                    },
+                    "id": 17,
+                    "macros": {
+                    },
+                    "name": "Speed / pit label",
+                    "plugins": [
+                    ],
+                    "text": {
+                        "fontColor": {
+                            "color": "#63D7FF",
+                            "type": "SOLID"
+                        },
+                        "fontFamily": "Manrope3",
+                        "fontSize": 18,
+                        "fontWeight": 800,
+                        "horizontalAlignment": "AlignCenter",
+                        "paddingBottom": 0,
+                        "paddingLeft": 0,
+                        "paddingRight": 0,
+                        "paddingTop": 0,
+                        "text": "SPEED  KM/H",
+                        "verticalAlignment": "AlignCenter",
+                        "wrapText": false
+                    },
+                    "textEffect": {
+                        "shadowBlur": 0,
+                        "shadowColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "shadowDepth": 0,
+                        "shadowDirection": 0
+                    },
+                    "type": "Text.qml"
+                },
+                {
+                    "actions": {
+                    },
+                    "binding": {
+                        "text.text": {
+                            "methods": [
+                                "Telemetry.get(\"v1/gameData/SpeedKmh\").value",
+                                "((r)=>{if(!(r!==null && r!==undefined && r!==\"\" && isFinite(Number(r))) || Number(r)<0 || Number(r)>999) return \"--\"; return \"\"+Number(r).toFixed(0)+\"\";})(_result)"
+                            ],
+                            "type": "METHOD_CHAINING"
+                        }
+                    },
+                    "borderStyle": {
+                        "allBorders": 0,
+                        "allCornerRadius": 0,
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "bordersBottom": 0,
+                        "bordersLeft": 0,
+                        "bordersRight": 0,
+                        "bordersTop": 0,
+                        "radiusBottomLeft": 0,
+                        "radiusBottomRight": 0,
+                        "radiusTopLeft": 0,
+                        "radiusTopRight": 0
+                    },
+                    "children": [
+                    ],
+                    "effect": {
+                        "blinkDelay": 250,
+                        "blinkEnabled": false,
+                        "blurRadius": 0,
+                        "gravitySensorEnabled": false,
+                        "opacity": 100,
+                        "outerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#00000000",
+                                "type": "SOLID"
+                            },
+                            "depth": 0,
+                            "direction": 0
+                        },
+                        "rotation": 0
+                    },
+                    "general": {
+                        "backgroundColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderRadius": 0,
+                        "borderWidth": 0,
+                        "height": 59,
+                        "locked": false,
+                        "visible": true,
+                        "width": 229,
+                        "x": 12,
+                        "y": 73
+                    },
+                    "id": 18,
+                    "macros": {
+                    },
+                    "name": "Speed",
+                    "plugins": [
+                    ],
+                    "text": {
+                        "fontColor": {
+                            "color": "#F5F7FA",
+                            "type": "SOLID"
+                        },
+                        "fontFamily": "Manrope3",
+                        "fontSize": 60,
+                        "fontWeight": 700,
+                        "horizontalAlignment": "AlignCenter",
+                        "paddingBottom": 0,
+                        "paddingLeft": 0,
+                        "paddingRight": 0,
+                        "paddingTop": 0,
+                        "text": "0",
+                        "verticalAlignment": "AlignCenter",
+                        "wrapText": false
+                    },
+                    "textEffect": {
+                        "shadowBlur": 0,
+                        "shadowColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "shadowDepth": 0,
+                        "shadowDirection": 0
+                    },
+                    "type": "Text.qml"
+                },
+                {
+                    "actions": {
+                    },
+                    "binding": {
+                    },
+                    "borderStyle": {
+                        "allBorders": 1,
+                        "allCornerRadius": 7,
+                        "borderColor": {
+                            "color": "#2B3747",
+                            "type": "SOLID"
+                        },
+                        "bordersBottom": 1,
+                        "bordersLeft": 1,
+                        "bordersRight": 1,
+                        "bordersTop": 1,
+                        "radiusBottomLeft": 7,
+                        "radiusBottomRight": 7,
+                        "radiusTopLeft": 7,
+                        "radiusTopRight": 7
+                    },
+                    "children": [
+                    ],
+                    "effect": {
+                        "blinkDelay": 250,
+                        "blinkEnabled": false,
+                        "blurRadius": 0,
+                        "gravitySensorEnabled": false,
+                        "innerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#FFFFFF",
+                                "type": "SOLID"
+                            },
+                            "size": 0
+                        },
+                        "opacity": 100,
+                        "outerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#00000000",
+                                "type": "SOLID"
+                            },
+                            "depth": 0,
+                            "direction": 0
+                        },
+                        "rotation": 0
+                    },
+                    "general": {
+                        "backgroundColor": {
+                            "color": "#1B2634",
+                            "type": "SOLID"
+                        },
+                        "borderColor": {
+                            "color": "#2B3747",
+                            "type": "SOLID"
+                        },
+                        "borderRadius": 7,
+                        "borderWidth": 1,
+                        "height": 125,
+                        "locked": false,
+                        "visible": true,
+                        "width": 220,
+                        "x": 253,
+                        "y": 44
+                    },
+                    "id": 19,
+                    "macros": {
+                    },
+                    "name": "Gear panel",
+                    "plugins": [
+                    ],
+                    "type": "Rectangle.qml"
+                },
+                {
+                    "actions": {
+                    },
+                    "binding": {
+                        "text.text": {
+                            "methods": [
+                                "Telemetry.get(\"v1/gameData/Gear\").value",
+                                "(function(r){if(r===null||r===undefined||r===\"\")return \"--\";if(String(r).toUpperCase()===\"N\")return \"N\";if(String(r).toUpperCase()===\"R\")return \"R\";var n=Number(r);return !isFinite(n)||n<-1||n>12?\"--\":n===-1?\"R\":n===0?\"N\":String(n);})(_result)"
+                            ],
+                            "type": "METHOD_CHAINING"
+                        }
+                    },
+                    "borderStyle": {
+                        "allBorders": 0,
+                        "allCornerRadius": 0,
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "bordersBottom": 0,
+                        "bordersLeft": 0,
+                        "bordersRight": 0,
+                        "bordersTop": 0,
+                        "radiusBottomLeft": 0,
+                        "radiusBottomRight": 0,
+                        "radiusTopLeft": 0,
+                        "radiusTopRight": 0
+                    },
+                    "children": [
+                    ],
+                    "effect": {
+                        "blinkDelay": 250,
+                        "blinkEnabled": false,
+                        "blurRadius": 0,
+                        "gravitySensorEnabled": false,
+                        "opacity": 100,
+                        "outerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#00000000",
+                                "type": "SOLID"
+                            },
+                            "depth": 0,
+                            "direction": 0
+                        },
+                        "rotation": 0
+                    },
+                    "general": {
+                        "backgroundColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderRadius": 0,
+                        "borderWidth": 0,
+                        "height": 101,
+                        "locked": false,
+                        "visible": true,
+                        "width": 208,
+                        "x": 259,
+                        "y": 45
+                    },
+                    "id": 20,
+                    "macros": {
+                    },
+                    "name": "Gear",
+                    "plugins": [
+                    ],
+                    "text": {
+                        "fontColor": {
+                            "color": "#F5F7FA",
+                            "type": "SOLID"
+                        },
+                        "fontFamily": "Manrope3",
+                        "fontSize": 93,
+                        "fontWeight": 700,
+                        "horizontalAlignment": "AlignCenter",
+                        "paddingBottom": 0,
+                        "paddingLeft": 0,
+                        "paddingRight": 0,
+                        "paddingTop": 0,
+                        "text": "N",
+                        "verticalAlignment": "AlignCenter",
+                        "wrapText": false
+                    },
+                    "textEffect": {
+                        "shadowBlur": 0,
+                        "shadowColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "shadowDepth": 0,
+                        "shadowDirection": 0
+                    },
+                    "type": "Text.qml"
+                },
+                {
+                    "actions": {
+                    },
+                    "binding": {
+                        "text.fontColor": {
+                            "methods": [
+                                "Telemetry.get(\"v1/gameData/WaterTempWarning\").value",
+                                "Number(_result)===1?\"#FF6979\":\"#A1AFBF\""
+                            ],
+                            "type": "METHOD_CHAINING"
+                        },
+                        "text.text": {
+                            "methods": [
+                                "Telemetry.get(\"v1/gameData/WaterTempWarning\").value",
+                                "Number(_result)===1?\"WATER TEMP !\":\"GEAR\""
+                            ],
+                            "type": "METHOD_CHAINING"
+                        }
+                    },
+                    "borderStyle": {
+                        "allBorders": 0,
+                        "allCornerRadius": 0,
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "bordersBottom": 0,
+                        "bordersLeft": 0,
+                        "bordersRight": 0,
+                        "bordersTop": 0,
+                        "radiusBottomLeft": 0,
+                        "radiusBottomRight": 0,
+                        "radiusTopLeft": 0,
+                        "radiusTopRight": 0
+                    },
+                    "children": [
+                    ],
+                    "effect": {
+                        "blinkDelay": 250,
+                        "blinkEnabled": false,
+                        "blurRadius": 0,
+                        "gravitySensorEnabled": false,
+                        "opacity": 100,
+                        "outerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#00000000",
+                                "type": "SOLID"
+                            },
+                            "depth": 0,
+                            "direction": 0
+                        },
+                        "rotation": 0
+                    },
+                    "general": {
+                        "backgroundColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderRadius": 0,
+                        "borderWidth": 0,
+                        "height": 17,
+                        "locked": false,
+                        "visible": true,
+                        "width": 208,
+                        "x": 259,
+                        "y": 146
+                    },
+                    "id": 21,
+                    "macros": {
+                    },
+                    "name": "Gear label",
+                    "plugins": [
+                    ],
+                    "text": {
+                        "fontColor": {
+                            "color": "#A1AFBF",
+                            "type": "SOLID"
+                        },
+                        "fontFamily": "Manrope3",
+                        "fontSize": 12,
+                        "fontWeight": 800,
+                        "horizontalAlignment": "AlignCenter",
+                        "paddingBottom": 0,
+                        "paddingLeft": 0,
+                        "paddingRight": 0,
+                        "paddingTop": 0,
+                        "text": "GEAR",
+                        "verticalAlignment": "AlignCenter",
+                        "wrapText": false
+                    },
+                    "textEffect": {
+                        "shadowBlur": 0,
+                        "shadowColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "shadowDepth": 0,
+                        "shadowDirection": 0
+                    },
+                    "type": "Text.qml"
+                },
+                {
+                    "actions": {
+                    },
+                    "binding": {
+                    },
+                    "borderStyle": {
+                        "allBorders": 1,
+                        "allCornerRadius": 6,
+                        "borderColor": {
+                            "color": "#2B3747",
+                            "type": "SOLID"
+                        },
+                        "bordersBottom": 1,
+                        "bordersLeft": 1,
+                        "bordersRight": 1,
+                        "bordersTop": 1,
+                        "radiusBottomLeft": 6,
+                        "radiusBottomRight": 6,
+                        "radiusTopLeft": 6,
+                        "radiusTopRight": 6
+                    },
+                    "children": [
+                    ],
+                    "effect": {
+                        "blinkDelay": 250,
+                        "blinkEnabled": false,
+                        "blurRadius": 0,
+                        "gravitySensorEnabled": false,
+                        "innerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#FFFFFF",
+                                "type": "SOLID"
+                            },
+                            "size": 0
+                        },
+                        "opacity": 100,
+                        "outerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#00000000",
+                                "type": "SOLID"
+                            },
+                            "depth": 0,
+                            "direction": 0
+                        },
+                        "rotation": 0
+                    },
+                    "general": {
+                        "backgroundColor": {
+                            "color": "#151D28",
+                            "type": "SOLID"
+                        },
+                        "borderColor": {
+                            "color": "#2B3747",
+                            "type": "SOLID"
+                        },
+                        "borderRadius": 6,
+                        "borderWidth": 1,
+                        "height": 61,
+                        "locked": false,
+                        "visible": true,
+                        "width": 295,
+                        "x": 479,
+                        "y": 44
+                    },
+                    "id": 22,
+                    "macros": {
+                    },
+                    "name": "AHEAD panel",
+                    "plugins": [
+                    ],
+                    "type": "Rectangle.qml"
+                },
+                {
+                    "actions": {
+                    },
+                    "binding": {
+                    },
+                    "borderStyle": {
+                        "allBorders": 0,
+                        "allCornerRadius": 1,
+                        "borderColor": {
+                            "color": "#63D7FF",
+                            "type": "SOLID"
+                        },
+                        "bordersBottom": 0,
+                        "bordersLeft": 0,
+                        "bordersRight": 0,
+                        "bordersTop": 0,
+                        "radiusBottomLeft": 1,
+                        "radiusBottomRight": 1,
+                        "radiusTopLeft": 1,
+                        "radiusTopRight": 1
+                    },
+                    "children": [
+                    ],
+                    "effect": {
+                        "blinkDelay": 250,
+                        "blinkEnabled": false,
+                        "blurRadius": 0,
+                        "gravitySensorEnabled": false,
+                        "innerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#FFFFFF",
+                                "type": "SOLID"
+                            },
+                            "size": 0
+                        },
+                        "opacity": 100,
+                        "outerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#00000000",
+                                "type": "SOLID"
+                            },
+                            "depth": 0,
+                            "direction": 0
+                        },
+                        "rotation": 0
+                    },
+                    "general": {
+                        "backgroundColor": {
+                            "color": "#63D7FF",
+                            "type": "SOLID"
+                        },
+                        "borderColor": {
+                            "color": "#63D7FF",
+                            "type": "SOLID"
+                        },
+                        "borderRadius": 1,
+                        "borderWidth": 0,
+                        "height": 43,
+                        "locked": false,
+                        "visible": true,
+                        "width": 3,
+                        "x": 485,
+                        "y": 53
+                    },
+                    "id": 23,
+                    "macros": {
+                    },
+                    "name": "AHEAD accent",
+                    "plugins": [
+                    ],
+                    "type": "Rectangle.qml"
+                },
+                {
+                    "actions": {
+                    },
+                    "binding": {
+                    },
+                    "borderStyle": {
+                        "allBorders": 0,
+                        "allCornerRadius": 0,
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "bordersBottom": 0,
+                        "bordersLeft": 0,
+                        "bordersRight": 0,
+                        "bordersTop": 0,
+                        "radiusBottomLeft": 0,
+                        "radiusBottomRight": 0,
+                        "radiusTopLeft": 0,
+                        "radiusTopRight": 0
+                    },
+                    "children": [
+                    ],
+                    "effect": {
+                        "blinkDelay": 250,
+                        "blinkEnabled": false,
+                        "blurRadius": 0,
+                        "gravitySensorEnabled": false,
+                        "opacity": 100,
+                        "outerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#00000000",
+                                "type": "SOLID"
+                            },
+                            "depth": 0,
+                            "direction": 0
+                        },
+                        "rotation": 0
+                    },
+                    "general": {
+                        "backgroundColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderRadius": 0,
+                        "borderWidth": 0,
+                        "height": 21,
+                        "locked": false,
+                        "visible": true,
+                        "width": 95,
+                        "x": 494,
+                        "y": 49
+                    },
+                    "id": 24,
+                    "macros": {
+                    },
+                    "name": "AHEAD label",
+                    "plugins": [
+                    ],
+                    "text": {
+                        "fontColor": {
+                            "color": "#63D7FF",
+                            "type": "SOLID"
+                        },
+                        "fontFamily": "Manrope3",
+                        "fontSize": 16,
+                        "fontWeight": 800,
+                        "horizontalAlignment": "AlignCenter",
+                        "paddingBottom": 0,
+                        "paddingLeft": 0,
+                        "paddingRight": 0,
+                        "paddingTop": 0,
+                        "text": "AHEAD",
+                        "verticalAlignment": "AlignCenter",
+                        "wrapText": false
+                    },
+                    "textEffect": {
+                        "shadowBlur": 0,
+                        "shadowColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "shadowDepth": 0,
+                        "shadowDirection": 0
+                    },
+                    "type": "Text.qml"
+                },
+                {
+                    "actions": {
+                    },
+                    "binding": {
+                        "text.fontColor": {
+                            "methods": [
+                                "Telemetry.get(\"v1/gameData/TimeGapPlaceAhead\").value",
+                                "(function(r){var n=Number(r);return n===1?\"#65E4A1\":n===2?\"#FF6979\":\"#A1AFBF\";})(_result)"
+                            ],
+                            "type": "METHOD_CHAINING"
+                        },
+                        "text.text": {
+                            "methods": [
+                                "Telemetry.get(\"v1/gameData/TimeGapPlaceAhead\").value",
+                                "(function(r){var n=Number(r);return n===1?\"▼ CLOSING\":n===2?\"▲ OPENING\":\"SECONDS\";})(_result)"
+                            ],
+                            "type": "METHOD_CHAINING"
+                        }
+                    },
+                    "borderStyle": {
+                        "allBorders": 0,
+                        "allCornerRadius": 0,
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "bordersBottom": 0,
+                        "bordersLeft": 0,
+                        "bordersRight": 0,
+                        "bordersTop": 0,
+                        "radiusBottomLeft": 0,
+                        "radiusBottomRight": 0,
+                        "radiusTopLeft": 0,
+                        "radiusTopRight": 0
+                    },
+                    "children": [
+                    ],
+                    "effect": {
+                        "blinkDelay": 250,
+                        "blinkEnabled": false,
+                        "blurRadius": 0,
+                        "gravitySensorEnabled": false,
+                        "opacity": 100,
+                        "outerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#00000000",
+                                "type": "SOLID"
+                            },
+                            "depth": 0,
+                            "direction": 0
+                        },
+                        "rotation": 0
+                    },
+                    "general": {
+                        "backgroundColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderRadius": 0,
+                        "borderWidth": 0,
+                        "height": 19,
+                        "locked": false,
+                        "visible": true,
+                        "width": 95,
+                        "x": 494,
+                        "y": 75
+                    },
+                    "id": 25,
+                    "macros": {
+                    },
+                    "name": "AHEAD seconds",
+                    "plugins": [
+                    ],
+                    "text": {
+                        "fontColor": {
+                            "color": "#A1AFBF",
+                            "type": "SOLID"
+                        },
+                        "fontFamily": "Manrope3",
+                        "fontSize": 11,
+                        "fontWeight": 700,
+                        "horizontalAlignment": "AlignCenter",
+                        "paddingBottom": 0,
+                        "paddingLeft": 0,
+                        "paddingRight": 0,
+                        "paddingTop": 0,
+                        "text": "SECONDS",
+                        "verticalAlignment": "AlignCenter",
+                        "wrapText": false
+                    },
+                    "textEffect": {
+                        "shadowBlur": 0,
+                        "shadowColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "shadowDepth": 0,
+                        "shadowDirection": 0
+                    },
+                    "type": "Text.qml"
+                },
+                {
+                    "actions": {
+                    },
+                    "binding": {
+                        "text.fontColor": {
+                            "methods": [
+                                "Telemetry.get(\"v1/gameData/TimeGapCarAhead\").value",
+                                "((r)=>{if(!(r!==null && r!==undefined && r!==\"\" && isFinite(Number(r))) || Number(r)<=0 || Number(r)>9999) return \"#A1AFBF\"; return Number(r)<1?\"#63D7FF\":\"#F5F7FA\";})(_result)"
+                            ],
+                            "type": "METHOD_CHAINING"
+                        },
+                        "text.text": {
+                            "methods": [
+                                "Telemetry.get(\"v1/gameData/TimeGapCarAhead\").value",
+                                "((r)=>{if(!(r!==null && r!==undefined && r!==\"\" && isFinite(Number(r))) || Number(r)<=0 || Number(r)>9999) return \"--.--\"; return Number(r).toFixed(2);})(_result)"
+                            ],
+                            "type": "METHOD_CHAINING"
+                        }
+                    },
+                    "borderStyle": {
+                        "allBorders": 0,
+                        "allCornerRadius": 0,
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "bordersBottom": 0,
+                        "bordersLeft": 0,
+                        "bordersRight": 0,
+                        "bordersTop": 0,
+                        "radiusBottomLeft": 0,
+                        "radiusBottomRight": 0,
+                        "radiusTopLeft": 0,
+                        "radiusTopRight": 0
+                    },
+                    "children": [
+                    ],
+                    "effect": {
+                        "blinkDelay": 250,
+                        "blinkEnabled": false,
+                        "blurRadius": 0,
+                        "gravitySensorEnabled": false,
+                        "opacity": 100,
+                        "outerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#00000000",
+                                "type": "SOLID"
+                            },
+                            "depth": 0,
+                            "direction": 0
+                        },
+                        "rotation": 0
+                    },
+                    "general": {
+                        "backgroundColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderRadius": 0,
+                        "borderWidth": 0,
+                        "height": 51,
+                        "locked": false,
+                        "visible": true,
+                        "width": 176,
+                        "x": 590,
+                        "y": 49
+                    },
+                    "id": 26,
+                    "macros": {
+                    },
+                    "name": "AHEAD gap",
+                    "plugins": [
+                    ],
+                    "text": {
+                        "fontColor": {
+                            "color": "#F5F7FA",
+                            "type": "SOLID"
+                        },
+                        "fontFamily": "Manrope3",
+                        "fontSize": 38,
+                        "fontWeight": 700,
+                        "horizontalAlignment": "AlignCenter",
+                        "paddingBottom": 0,
+                        "paddingLeft": 0,
+                        "paddingRight": 0,
+                        "paddingTop": 0,
+                        "text": "--.--",
+                        "verticalAlignment": "AlignCenter",
+                        "wrapText": false
+                    },
+                    "textEffect": {
+                        "shadowBlur": 0,
+                        "shadowColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "shadowDepth": 0,
+                        "shadowDirection": 0
+                    },
+                    "type": "Text.qml"
+                },
+                {
+                    "actions": {
+                    },
+                    "binding": {
+                    },
+                    "borderStyle": {
+                        "allBorders": 1,
+                        "allCornerRadius": 6,
+                        "borderColor": {
+                            "color": "#2B3747",
+                            "type": "SOLID"
+                        },
+                        "bordersBottom": 1,
+                        "bordersLeft": 1,
+                        "bordersRight": 1,
+                        "bordersTop": 1,
+                        "radiusBottomLeft": 6,
+                        "radiusBottomRight": 6,
+                        "radiusTopLeft": 6,
+                        "radiusTopRight": 6
+                    },
+                    "children": [
+                    ],
+                    "effect": {
+                        "blinkDelay": 250,
+                        "blinkEnabled": false,
+                        "blurRadius": 0,
+                        "gravitySensorEnabled": false,
+                        "innerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#FFFFFF",
+                                "type": "SOLID"
+                            },
+                            "size": 0
+                        },
+                        "opacity": 100,
+                        "outerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#00000000",
+                                "type": "SOLID"
+                            },
+                            "depth": 0,
+                            "direction": 0
+                        },
+                        "rotation": 0
+                    },
+                    "general": {
+                        "backgroundColor": {
+                            "color": "#151D28",
+                            "type": "SOLID"
+                        },
+                        "borderColor": {
+                            "color": "#2B3747",
+                            "type": "SOLID"
+                        },
+                        "borderRadius": 6,
+                        "borderWidth": 1,
+                        "height": 61,
+                        "locked": false,
+                        "visible": true,
+                        "width": 295,
+                        "x": 479,
+                        "y": 108
+                    },
+                    "id": 27,
+                    "macros": {
+                    },
+                    "name": "BEHIND panel",
+                    "plugins": [
+                    ],
+                    "type": "Rectangle.qml"
+                },
+                {
+                    "actions": {
+                    },
+                    "binding": {
+                    },
+                    "borderStyle": {
+                        "allBorders": 0,
+                        "allCornerRadius": 1,
+                        "borderColor": {
+                            "color": "#FFD366",
+                            "type": "SOLID"
+                        },
+                        "bordersBottom": 0,
+                        "bordersLeft": 0,
+                        "bordersRight": 0,
+                        "bordersTop": 0,
+                        "radiusBottomLeft": 1,
+                        "radiusBottomRight": 1,
+                        "radiusTopLeft": 1,
+                        "radiusTopRight": 1
+                    },
+                    "children": [
+                    ],
+                    "effect": {
+                        "blinkDelay": 250,
+                        "blinkEnabled": false,
+                        "blurRadius": 0,
+                        "gravitySensorEnabled": false,
+                        "innerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#FFFFFF",
+                                "type": "SOLID"
+                            },
+                            "size": 0
+                        },
+                        "opacity": 100,
+                        "outerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#00000000",
+                                "type": "SOLID"
+                            },
+                            "depth": 0,
+                            "direction": 0
+                        },
+                        "rotation": 0
+                    },
+                    "general": {
+                        "backgroundColor": {
+                            "color": "#FFD366",
+                            "type": "SOLID"
+                        },
+                        "borderColor": {
+                            "color": "#FFD366",
+                            "type": "SOLID"
+                        },
+                        "borderRadius": 1,
+                        "borderWidth": 0,
+                        "height": 43,
+                        "locked": false,
+                        "visible": true,
+                        "width": 3,
+                        "x": 485,
+                        "y": 117
+                    },
+                    "id": 28,
+                    "macros": {
+                    },
+                    "name": "BEHIND accent",
+                    "plugins": [
+                    ],
+                    "type": "Rectangle.qml"
+                },
+                {
+                    "actions": {
+                    },
+                    "binding": {
+                    },
+                    "borderStyle": {
+                        "allBorders": 0,
+                        "allCornerRadius": 0,
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "bordersBottom": 0,
+                        "bordersLeft": 0,
+                        "bordersRight": 0,
+                        "bordersTop": 0,
+                        "radiusBottomLeft": 0,
+                        "radiusBottomRight": 0,
+                        "radiusTopLeft": 0,
+                        "radiusTopRight": 0
+                    },
+                    "children": [
+                    ],
+                    "effect": {
+                        "blinkDelay": 250,
+                        "blinkEnabled": false,
+                        "blurRadius": 0,
+                        "gravitySensorEnabled": false,
+                        "opacity": 100,
+                        "outerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#00000000",
+                                "type": "SOLID"
+                            },
+                            "depth": 0,
+                            "direction": 0
+                        },
+                        "rotation": 0
+                    },
+                    "general": {
+                        "backgroundColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderRadius": 0,
+                        "borderWidth": 0,
+                        "height": 21,
+                        "locked": false,
+                        "visible": true,
+                        "width": 95,
+                        "x": 494,
+                        "y": 113
+                    },
+                    "id": 29,
+                    "macros": {
+                    },
+                    "name": "BEHIND label",
+                    "plugins": [
+                    ],
+                    "text": {
+                        "fontColor": {
+                            "color": "#FFD366",
+                            "type": "SOLID"
+                        },
+                        "fontFamily": "Manrope3",
+                        "fontSize": 16,
+                        "fontWeight": 800,
+                        "horizontalAlignment": "AlignCenter",
+                        "paddingBottom": 0,
+                        "paddingLeft": 0,
+                        "paddingRight": 0,
+                        "paddingTop": 0,
+                        "text": "BEHIND",
+                        "verticalAlignment": "AlignCenter",
+                        "wrapText": false
+                    },
+                    "textEffect": {
+                        "shadowBlur": 0,
+                        "shadowColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "shadowDepth": 0,
+                        "shadowDirection": 0
+                    },
+                    "type": "Text.qml"
+                },
+                {
+                    "actions": {
+                    },
+                    "binding": {
+                        "text.fontColor": {
+                            "methods": [
+                                "Telemetry.get(\"v1/gameData/TimeGapPlaceBehind\").value",
+                                "(function(r){var n=Number(r);return n===1?\"#FF6979\":n===2?\"#65E4A1\":\"#A1AFBF\";})(_result)"
+                            ],
+                            "type": "METHOD_CHAINING"
+                        },
+                        "text.text": {
+                            "methods": [
+                                "Telemetry.get(\"v1/gameData/TimeGapPlaceBehind\").value",
+                                "(function(r){var n=Number(r);return n===1?\"▼ CLOSING\":n===2?\"▲ OPENING\":\"SECONDS\";})(_result)"
+                            ],
+                            "type": "METHOD_CHAINING"
+                        }
+                    },
+                    "borderStyle": {
+                        "allBorders": 0,
+                        "allCornerRadius": 0,
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "bordersBottom": 0,
+                        "bordersLeft": 0,
+                        "bordersRight": 0,
+                        "bordersTop": 0,
+                        "radiusBottomLeft": 0,
+                        "radiusBottomRight": 0,
+                        "radiusTopLeft": 0,
+                        "radiusTopRight": 0
+                    },
+                    "children": [
+                    ],
+                    "effect": {
+                        "blinkDelay": 250,
+                        "blinkEnabled": false,
+                        "blurRadius": 0,
+                        "gravitySensorEnabled": false,
+                        "opacity": 100,
+                        "outerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#00000000",
+                                "type": "SOLID"
+                            },
+                            "depth": 0,
+                            "direction": 0
+                        },
+                        "rotation": 0
+                    },
+                    "general": {
+                        "backgroundColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderRadius": 0,
+                        "borderWidth": 0,
+                        "height": 19,
+                        "locked": false,
+                        "visible": true,
+                        "width": 95,
+                        "x": 494,
+                        "y": 139
+                    },
+                    "id": 30,
+                    "macros": {
+                    },
+                    "name": "BEHIND seconds",
+                    "plugins": [
+                    ],
+                    "text": {
+                        "fontColor": {
+                            "color": "#A1AFBF",
+                            "type": "SOLID"
+                        },
+                        "fontFamily": "Manrope3",
+                        "fontSize": 11,
+                        "fontWeight": 700,
+                        "horizontalAlignment": "AlignCenter",
+                        "paddingBottom": 0,
+                        "paddingLeft": 0,
+                        "paddingRight": 0,
+                        "paddingTop": 0,
+                        "text": "SECONDS",
+                        "verticalAlignment": "AlignCenter",
+                        "wrapText": false
+                    },
+                    "textEffect": {
+                        "shadowBlur": 0,
+                        "shadowColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "shadowDepth": 0,
+                        "shadowDirection": 0
+                    },
+                    "type": "Text.qml"
+                },
+                {
+                    "actions": {
+                    },
+                    "binding": {
+                        "text.fontColor": {
+                            "methods": [
+                                "Telemetry.get(\"v1/gameData/TimeGapCarBehind\").value",
+                                "((r)=>{if(!(r!==null && r!==undefined && r!==\"\" && isFinite(Number(r))) || Number(r)<=0 || Number(r)>9999) return \"#A1AFBF\"; return Number(r)<1?\"#FF6979\":\"#F5F7FA\";})(_result)"
+                            ],
+                            "type": "METHOD_CHAINING"
+                        },
+                        "text.text": {
+                            "methods": [
+                                "Telemetry.get(\"v1/gameData/TimeGapCarBehind\").value",
+                                "((r)=>{if(!(r!==null && r!==undefined && r!==\"\" && isFinite(Number(r))) || Number(r)<=0 || Number(r)>9999) return \"--.--\"; return Number(r).toFixed(2);})(_result)"
+                            ],
+                            "type": "METHOD_CHAINING"
+                        }
+                    },
+                    "borderStyle": {
+                        "allBorders": 0,
+                        "allCornerRadius": 0,
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "bordersBottom": 0,
+                        "bordersLeft": 0,
+                        "bordersRight": 0,
+                        "bordersTop": 0,
+                        "radiusBottomLeft": 0,
+                        "radiusBottomRight": 0,
+                        "radiusTopLeft": 0,
+                        "radiusTopRight": 0
+                    },
+                    "children": [
+                    ],
+                    "effect": {
+                        "blinkDelay": 250,
+                        "blinkEnabled": false,
+                        "blurRadius": 0,
+                        "gravitySensorEnabled": false,
+                        "opacity": 100,
+                        "outerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#00000000",
+                                "type": "SOLID"
+                            },
+                            "depth": 0,
+                            "direction": 0
+                        },
+                        "rotation": 0
+                    },
+                    "general": {
+                        "backgroundColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderRadius": 0,
+                        "borderWidth": 0,
+                        "height": 51,
+                        "locked": false,
+                        "visible": true,
+                        "width": 176,
+                        "x": 590,
+                        "y": 113
+                    },
+                    "id": 31,
+                    "macros": {
+                    },
+                    "name": "BEHIND gap",
+                    "plugins": [
+                    ],
+                    "text": {
+                        "fontColor": {
+                            "color": "#F5F7FA",
+                            "type": "SOLID"
+                        },
+                        "fontFamily": "Manrope3",
+                        "fontSize": 38,
+                        "fontWeight": 700,
+                        "horizontalAlignment": "AlignCenter",
+                        "paddingBottom": 0,
+                        "paddingLeft": 0,
+                        "paddingRight": 0,
+                        "paddingTop": 0,
+                        "text": "--.--",
+                        "verticalAlignment": "AlignCenter",
+                        "wrapText": false
+                    },
+                    "textEffect": {
+                        "shadowBlur": 0,
+                        "shadowColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "shadowDepth": 0,
+                        "shadowDirection": 0
+                    },
+                    "type": "Text.qml"
+                },
+                {
+                    "actions": {
+                    },
+                    "binding": {
+                        "general.backgroundColor": {
+                            "methods": [
+                                "Telemetry.get(\"v1/gameData/OvertakeActivationDistance\").value",
+                                "(function(r){var m=Number(r)||0;return (m&128)&&(m&16)?\"#51411B\":\"#151D28\";})(_result)"
+                            ],
+                            "type": "METHOD_CHAINING"
+                        }
+                    },
+                    "borderStyle": {
+                        "allBorders": 1,
+                        "allCornerRadius": 6,
+                        "borderColor": {
+                            "color": "#2B3747",
+                            "type": "SOLID"
+                        },
+                        "bordersBottom": 1,
+                        "bordersLeft": 1,
+                        "bordersRight": 1,
+                        "bordersTop": 1,
+                        "radiusBottomLeft": 6,
+                        "radiusBottomRight": 6,
+                        "radiusTopLeft": 6,
+                        "radiusTopRight": 6
+                    },
+                    "children": [
+                    ],
+                    "effect": {
+                        "blinkDelay": 250,
+                        "blinkEnabled": false,
+                        "blurRadius": 0,
+                        "gravitySensorEnabled": false,
+                        "innerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#FFFFFF",
+                                "type": "SOLID"
+                            },
+                            "size": 0
+                        },
+                        "opacity": 100,
+                        "outerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#00000000",
+                                "type": "SOLID"
+                            },
+                            "depth": 0,
+                            "direction": 0
+                        },
+                        "rotation": 0
+                    },
+                    "general": {
+                        "backgroundColor": {
+                            "color": "#151D28",
+                            "type": "SOLID"
+                        },
+                        "borderColor": {
+                            "color": "#2B3747",
+                            "type": "SOLID"
+                        },
+                        "borderRadius": 6,
+                        "borderWidth": 1,
+                        "height": 67,
+                        "locked": false,
+                        "visible": true,
+                        "width": 106,
+                        "x": 6,
+                        "y": 175
+                    },
+                    "id": 32,
+                    "macros": {
+                    },
+                    "name": "TC tile",
+                    "plugins": [
+                    ],
+                    "type": "Rectangle.qml"
+                },
+                {
+                    "actions": {
+                    },
+                    "binding": {
+                        "text.text": {
+                            "methods": [
+                                "Telemetry.get(\"v1/gameData/OvertakeActivationDistance\").value",
+                                "(function(r){var m=Number(r)||0;return (m&128)&&!(m&1)?\"TC N/A\":(m&128)&&(m&16)?\"TC *\":\"TC\";})(_result)"
+                            ],
+                            "type": "METHOD_CHAINING"
+                        }
+                    },
+                    "borderStyle": {
+                        "allBorders": 0,
+                        "allCornerRadius": 0,
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "bordersBottom": 0,
+                        "bordersLeft": 0,
+                        "bordersRight": 0,
+                        "bordersTop": 0,
+                        "radiusBottomLeft": 0,
+                        "radiusBottomRight": 0,
+                        "radiusTopLeft": 0,
+                        "radiusTopRight": 0
+                    },
+                    "children": [
+                    ],
+                    "effect": {
+                        "blinkDelay": 250,
+                        "blinkEnabled": false,
+                        "blurRadius": 0,
+                        "gravitySensorEnabled": false,
+                        "opacity": 100,
+                        "outerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#00000000",
+                                "type": "SOLID"
+                            },
+                            "depth": 0,
+                            "direction": 0
+                        },
+                        "rotation": 0
+                    },
+                    "general": {
+                        "backgroundColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderRadius": 0,
+                        "borderWidth": 0,
+                        "height": 17,
+                        "locked": false,
+                        "visible": true,
+                        "width": 100,
+                        "x": 9,
+                        "y": 179
+                    },
+                    "id": 33,
+                    "macros": {
+                    },
+                    "name": "TC label",
+                    "plugins": [
+                    ],
+                    "text": {
+                        "fontColor": {
+                            "color": "#A1AFBF",
+                            "type": "SOLID"
+                        },
+                        "fontFamily": "Manrope3",
+                        "fontSize": 14,
+                        "fontWeight": 800,
+                        "horizontalAlignment": "AlignCenter",
+                        "paddingBottom": 0,
+                        "paddingLeft": 0,
+                        "paddingRight": 0,
+                        "paddingTop": 0,
+                        "text": "TC",
+                        "verticalAlignment": "AlignCenter",
+                        "wrapText": false
+                    },
+                    "textEffect": {
+                        "shadowBlur": 0,
+                        "shadowColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "shadowDepth": 0,
+                        "shadowDirection": 0
+                    },
+                    "type": "Text.qml"
+                },
+                {
+                    "actions": {
+                    },
+                    "binding": {
+                        "text.text": {
+                            "methods": [
+                                "Telemetry.get(\"v1/gameData/TCLevel\").value",
+                                "(function(){var m=0;try{m=Number(Telemetry.get(\"v1/gameData/OvertakeActivationDistance\").value)||0;}catch(e){};if((m&128)&&!(m&1))return \"--\";return ((r)=>{if(!(r!==null && r!==undefined && r!==\"\" && isFinite(Number(r))) || Number(r)<0 || Number(r)>99) return \"--\"; return \"\"+Number(r).toFixed(0)+\"\";})(_result);})()"
+                            ],
+                            "type": "METHOD_CHAINING"
+                        }
+                    },
+                    "borderStyle": {
+                        "allBorders": 0,
+                        "allCornerRadius": 0,
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "bordersBottom": 0,
+                        "bordersLeft": 0,
+                        "bordersRight": 0,
+                        "bordersTop": 0,
+                        "radiusBottomLeft": 0,
+                        "radiusBottomRight": 0,
+                        "radiusTopLeft": 0,
+                        "radiusTopRight": 0
+                    },
+                    "children": [
+                    ],
+                    "effect": {
+                        "blinkDelay": 250,
+                        "blinkEnabled": false,
+                        "blurRadius": 0,
+                        "gravitySensorEnabled": false,
+                        "opacity": 100,
+                        "outerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#00000000",
+                                "type": "SOLID"
+                            },
+                            "depth": 0,
+                            "direction": 0
+                        },
+                        "rotation": 0
+                    },
+                    "general": {
+                        "backgroundColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderRadius": 0,
+                        "borderWidth": 0,
+                        "height": 41,
+                        "locked": false,
+                        "visible": true,
+                        "width": 100,
+                        "x": 9,
+                        "y": 197
+                    },
+                    "id": 34,
+                    "macros": {
+                    },
+                    "name": "TC value",
+                    "plugins": [
+                    ],
+                    "text": {
+                        "fontColor": {
+                            "color": "#FFD366",
+                            "type": "SOLID"
+                        },
+                        "fontFamily": "Manrope3",
+                        "fontSize": 33,
+                        "fontWeight": 700,
+                        "horizontalAlignment": "AlignCenter",
+                        "paddingBottom": 0,
+                        "paddingLeft": 0,
+                        "paddingRight": 0,
+                        "paddingTop": 0,
+                        "text": "--",
+                        "verticalAlignment": "AlignCenter",
+                        "wrapText": false
+                    },
+                    "textEffect": {
+                        "shadowBlur": 0,
+                        "shadowColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "shadowDepth": 0,
+                        "shadowDirection": 0
+                    },
+                    "type": "Text.qml"
+                },
+                {
+                    "actions": {
+                    },
+                    "binding": {
+                        "general.backgroundColor": {
+                            "methods": [
+                                "Telemetry.get(\"v1/gameData/OvertakeActivationDistance\").value",
+                                "(function(r){var m=Number(r)||0;return (m&128)&&(m&32)?\"#153E53\":\"#151D28\";})(_result)"
+                            ],
+                            "type": "METHOD_CHAINING"
+                        }
+                    },
+                    "borderStyle": {
+                        "allBorders": 1,
+                        "allCornerRadius": 6,
+                        "borderColor": {
+                            "color": "#2B3747",
+                            "type": "SOLID"
+                        },
+                        "bordersBottom": 1,
+                        "bordersLeft": 1,
+                        "bordersRight": 1,
+                        "bordersTop": 1,
+                        "radiusBottomLeft": 6,
+                        "radiusBottomRight": 6,
+                        "radiusTopLeft": 6,
+                        "radiusTopRight": 6
+                    },
+                    "children": [
+                    ],
+                    "effect": {
+                        "blinkDelay": 250,
+                        "blinkEnabled": false,
+                        "blurRadius": 0,
+                        "gravitySensorEnabled": false,
+                        "innerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#FFFFFF",
+                                "type": "SOLID"
+                            },
+                            "size": 0
+                        },
+                        "opacity": 100,
+                        "outerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#00000000",
+                                "type": "SOLID"
+                            },
+                            "depth": 0,
+                            "direction": 0
+                        },
+                        "rotation": 0
+                    },
+                    "general": {
+                        "backgroundColor": {
+                            "color": "#151D28",
+                            "type": "SOLID"
+                        },
+                        "borderColor": {
+                            "color": "#2B3747",
+                            "type": "SOLID"
+                        },
+                        "borderRadius": 6,
+                        "borderWidth": 1,
+                        "height": 67,
+                        "locked": false,
+                        "visible": true,
+                        "width": 106,
+                        "x": 118,
+                        "y": 175
+                    },
+                    "id": 35,
+                    "macros": {
+                    },
+                    "name": "ABS tile",
+                    "plugins": [
+                    ],
+                    "type": "Rectangle.qml"
+                },
+                {
+                    "actions": {
+                    },
+                    "binding": {
+                        "text.text": {
+                            "methods": [
+                                "Telemetry.get(\"v1/gameData/OvertakeActivationDistance\").value",
+                                "(function(r){var m=Number(r)||0;return (m&128)&&!(m&2)?\"ABS N/A\":(m&128)&&(m&32)?\"ABS *\":\"ABS\";})(_result)"
+                            ],
+                            "type": "METHOD_CHAINING"
+                        }
+                    },
+                    "borderStyle": {
+                        "allBorders": 0,
+                        "allCornerRadius": 0,
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "bordersBottom": 0,
+                        "bordersLeft": 0,
+                        "bordersRight": 0,
+                        "bordersTop": 0,
+                        "radiusBottomLeft": 0,
+                        "radiusBottomRight": 0,
+                        "radiusTopLeft": 0,
+                        "radiusTopRight": 0
+                    },
+                    "children": [
+                    ],
+                    "effect": {
+                        "blinkDelay": 250,
+                        "blinkEnabled": false,
+                        "blurRadius": 0,
+                        "gravitySensorEnabled": false,
+                        "opacity": 100,
+                        "outerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#00000000",
+                                "type": "SOLID"
+                            },
+                            "depth": 0,
+                            "direction": 0
+                        },
+                        "rotation": 0
+                    },
+                    "general": {
+                        "backgroundColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderRadius": 0,
+                        "borderWidth": 0,
+                        "height": 17,
+                        "locked": false,
+                        "visible": true,
+                        "width": 100,
+                        "x": 121,
+                        "y": 179
+                    },
+                    "id": 36,
+                    "macros": {
+                    },
+                    "name": "ABS label",
+                    "plugins": [
+                    ],
+                    "text": {
+                        "fontColor": {
+                            "color": "#A1AFBF",
+                            "type": "SOLID"
+                        },
+                        "fontFamily": "Manrope3",
+                        "fontSize": 14,
+                        "fontWeight": 800,
+                        "horizontalAlignment": "AlignCenter",
+                        "paddingBottom": 0,
+                        "paddingLeft": 0,
+                        "paddingRight": 0,
+                        "paddingTop": 0,
+                        "text": "ABS",
+                        "verticalAlignment": "AlignCenter",
+                        "wrapText": false
+                    },
+                    "textEffect": {
+                        "shadowBlur": 0,
+                        "shadowColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "shadowDepth": 0,
+                        "shadowDirection": 0
+                    },
+                    "type": "Text.qml"
+                },
+                {
+                    "actions": {
+                    },
+                    "binding": {
+                        "text.text": {
+                            "methods": [
+                                "Telemetry.get(\"v1/gameData/ABSLevel\").value",
+                                "(function(){var m=0;try{m=Number(Telemetry.get(\"v1/gameData/OvertakeActivationDistance\").value)||0;}catch(e){};if((m&128)&&!(m&2))return \"--\";return ((r)=>{if(!(r!==null && r!==undefined && r!==\"\" && isFinite(Number(r))) || Number(r)<0 || Number(r)>99) return \"--\"; return \"\"+Number(r).toFixed(0)+\"\";})(_result);})()"
+                            ],
+                            "type": "METHOD_CHAINING"
+                        }
+                    },
+                    "borderStyle": {
+                        "allBorders": 0,
+                        "allCornerRadius": 0,
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "bordersBottom": 0,
+                        "bordersLeft": 0,
+                        "bordersRight": 0,
+                        "bordersTop": 0,
+                        "radiusBottomLeft": 0,
+                        "radiusBottomRight": 0,
+                        "radiusTopLeft": 0,
+                        "radiusTopRight": 0
+                    },
+                    "children": [
+                    ],
+                    "effect": {
+                        "blinkDelay": 250,
+                        "blinkEnabled": false,
+                        "blurRadius": 0,
+                        "gravitySensorEnabled": false,
+                        "opacity": 100,
+                        "outerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#00000000",
+                                "type": "SOLID"
+                            },
+                            "depth": 0,
+                            "direction": 0
+                        },
+                        "rotation": 0
+                    },
+                    "general": {
+                        "backgroundColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderRadius": 0,
+                        "borderWidth": 0,
+                        "height": 41,
+                        "locked": false,
+                        "visible": true,
+                        "width": 100,
+                        "x": 121,
+                        "y": 197
+                    },
+                    "id": 37,
+                    "macros": {
+                    },
+                    "name": "ABS value",
+                    "plugins": [
+                    ],
+                    "text": {
+                        "fontColor": {
+                            "color": "#63D7FF",
+                            "type": "SOLID"
+                        },
+                        "fontFamily": "Manrope3",
+                        "fontSize": 33,
+                        "fontWeight": 700,
+                        "horizontalAlignment": "AlignCenter",
+                        "paddingBottom": 0,
+                        "paddingLeft": 0,
+                        "paddingRight": 0,
+                        "paddingTop": 0,
+                        "text": "--",
+                        "verticalAlignment": "AlignCenter",
+                        "wrapText": false
+                    },
+                    "textEffect": {
+                        "shadowBlur": 0,
+                        "shadowColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "shadowDepth": 0,
+                        "shadowDirection": 0
+                    },
+                    "type": "Text.qml"
+                },
+                {
+                    "actions": {
+                    },
+                    "binding": {
+                        "general.backgroundColor": {
+                            "methods": [
+                                "Telemetry.get(\"v1/gameData/OvertakeActivationDistance\").value",
+                                "(function(r){var m=Number(r)||0;return (m&128)&&(m&64)?\"#46305A\":\"#151D28\";})(_result)"
+                            ],
+                            "type": "METHOD_CHAINING"
+                        }
+                    },
+                    "borderStyle": {
+                        "allBorders": 1,
+                        "allCornerRadius": 6,
+                        "borderColor": {
+                            "color": "#2B3747",
+                            "type": "SOLID"
+                        },
+                        "bordersBottom": 1,
+                        "bordersLeft": 1,
+                        "bordersRight": 1,
+                        "bordersTop": 1,
+                        "radiusBottomLeft": 6,
+                        "radiusBottomRight": 6,
+                        "radiusTopLeft": 6,
+                        "radiusTopRight": 6
+                    },
+                    "children": [
+                    ],
+                    "effect": {
+                        "blinkDelay": 250,
+                        "blinkEnabled": false,
+                        "blurRadius": 0,
+                        "gravitySensorEnabled": false,
+                        "innerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#FFFFFF",
+                                "type": "SOLID"
+                            },
+                            "size": 0
+                        },
+                        "opacity": 100,
+                        "outerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#00000000",
+                                "type": "SOLID"
+                            },
+                            "depth": 0,
+                            "direction": 0
+                        },
+                        "rotation": 0
+                    },
+                    "general": {
+                        "backgroundColor": {
+                            "color": "#151D28",
+                            "type": "SOLID"
+                        },
+                        "borderColor": {
+                            "color": "#2B3747",
+                            "type": "SOLID"
+                        },
+                        "borderRadius": 6,
+                        "borderWidth": 1,
+                        "height": 67,
+                        "locked": false,
+                        "visible": true,
+                        "width": 128,
+                        "x": 230,
+                        "y": 175
+                    },
+                    "id": 38,
+                    "macros": {
+                    },
+                    "name": "BIAS % tile",
+                    "plugins": [
+                    ],
+                    "type": "Rectangle.qml"
+                },
+                {
+                    "actions": {
+                    },
+                    "binding": {
+                        "text.text": {
+                            "methods": [
+                                "Telemetry.get(\"v1/gameData/OvertakeActivationDistance\").value",
+                                "(function(r){var m=Number(r)||0;return (m&128)&&(m&64)?\"BIAS % *\":\"BIAS %\";})(_result)"
+                            ],
+                            "type": "METHOD_CHAINING"
+                        }
+                    },
+                    "borderStyle": {
+                        "allBorders": 0,
+                        "allCornerRadius": 0,
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "bordersBottom": 0,
+                        "bordersLeft": 0,
+                        "bordersRight": 0,
+                        "bordersTop": 0,
+                        "radiusBottomLeft": 0,
+                        "radiusBottomRight": 0,
+                        "radiusTopLeft": 0,
+                        "radiusTopRight": 0
+                    },
+                    "children": [
+                    ],
+                    "effect": {
+                        "blinkDelay": 250,
+                        "blinkEnabled": false,
+                        "blurRadius": 0,
+                        "gravitySensorEnabled": false,
+                        "opacity": 100,
+                        "outerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#00000000",
+                                "type": "SOLID"
+                            },
+                            "depth": 0,
+                            "direction": 0
+                        },
+                        "rotation": 0
+                    },
+                    "general": {
+                        "backgroundColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderRadius": 0,
+                        "borderWidth": 0,
+                        "height": 17,
+                        "locked": false,
+                        "visible": true,
+                        "width": 122,
+                        "x": 233,
+                        "y": 179
+                    },
+                    "id": 39,
+                    "macros": {
+                    },
+                    "name": "BIAS % label",
+                    "plugins": [
+                    ],
+                    "text": {
+                        "fontColor": {
+                            "color": "#A1AFBF",
+                            "type": "SOLID"
+                        },
+                        "fontFamily": "Manrope3",
+                        "fontSize": 14,
+                        "fontWeight": 800,
+                        "horizontalAlignment": "AlignCenter",
+                        "paddingBottom": 0,
+                        "paddingLeft": 0,
+                        "paddingRight": 0,
+                        "paddingTop": 0,
+                        "text": "BIAS %",
+                        "verticalAlignment": "AlignCenter",
+                        "wrapText": false
+                    },
+                    "textEffect": {
+                        "shadowBlur": 0,
+                        "shadowColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "shadowDepth": 0,
+                        "shadowDirection": 0
+                    },
+                    "type": "Text.qml"
+                },
+                {
+                    "actions": {
+                    },
+                    "binding": {
+                        "text.text": {
+                            "methods": [
+                                "Telemetry.get(\"v1/gameData/BrakeBias\").value",
+                                "((r)=>{if(!(r!==null && r!==undefined && r!==\"\" && isFinite(Number(r))) || Number(r)<0.01 || Number(r)>100) return \"--\"; return \"\"+Number(r).toFixed(1)+\"\";})(_result)"
+                            ],
+                            "type": "METHOD_CHAINING"
+                        }
+                    },
+                    "borderStyle": {
+                        "allBorders": 0,
+                        "allCornerRadius": 0,
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "bordersBottom": 0,
+                        "bordersLeft": 0,
+                        "bordersRight": 0,
+                        "bordersTop": 0,
+                        "radiusBottomLeft": 0,
+                        "radiusBottomRight": 0,
+                        "radiusTopLeft": 0,
+                        "radiusTopRight": 0
+                    },
+                    "children": [
+                    ],
+                    "effect": {
+                        "blinkDelay": 250,
+                        "blinkEnabled": false,
+                        "blurRadius": 0,
+                        "gravitySensorEnabled": false,
+                        "opacity": 100,
+                        "outerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#00000000",
+                                "type": "SOLID"
+                            },
+                            "depth": 0,
+                            "direction": 0
+                        },
+                        "rotation": 0
+                    },
+                    "general": {
+                        "backgroundColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderRadius": 0,
+                        "borderWidth": 0,
+                        "height": 41,
+                        "locked": false,
+                        "visible": true,
+                        "width": 122,
+                        "x": 233,
+                        "y": 197
+                    },
+                    "id": 40,
+                    "macros": {
+                    },
+                    "name": "BIAS % value",
+                    "plugins": [
+                    ],
+                    "text": {
+                        "fontColor": {
+                            "color": "#C9A6FF",
+                            "type": "SOLID"
+                        },
+                        "fontFamily": "Manrope3",
+                        "fontSize": 33,
+                        "fontWeight": 700,
+                        "horizontalAlignment": "AlignCenter",
+                        "paddingBottom": 0,
+                        "paddingLeft": 0,
+                        "paddingRight": 0,
+                        "paddingTop": 0,
+                        "text": "--",
+                        "verticalAlignment": "AlignCenter",
+                        "wrapText": false
+                    },
+                    "textEffect": {
+                        "shadowBlur": 0,
+                        "shadowColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "shadowDepth": 0,
+                        "shadowDirection": 0
+                    },
+                    "type": "Text.qml"
+                },
+                {
+                    "actions": {
+                    },
+                    "binding": {
+                    },
+                    "borderStyle": {
+                        "allBorders": 1,
+                        "allCornerRadius": 6,
+                        "borderColor": {
+                            "color": "#2B3747",
+                            "type": "SOLID"
+                        },
+                        "bordersBottom": 1,
+                        "bordersLeft": 1,
+                        "bordersRight": 1,
+                        "bordersTop": 1,
+                        "radiusBottomLeft": 6,
+                        "radiusBottomRight": 6,
+                        "radiusTopLeft": 6,
+                        "radiusTopRight": 6
+                    },
+                    "children": [
+                    ],
+                    "effect": {
+                        "blinkDelay": 250,
+                        "blinkEnabled": false,
+                        "blurRadius": 0,
+                        "gravitySensorEnabled": false,
+                        "innerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#FFFFFF",
+                                "type": "SOLID"
+                            },
+                            "size": 0
+                        },
+                        "opacity": 100,
+                        "outerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#00000000",
+                                "type": "SOLID"
+                            },
+                            "depth": 0,
+                            "direction": 0
+                        },
+                        "rotation": 0
+                    },
+                    "general": {
+                        "backgroundColor": {
+                            "color": "#151D28",
+                            "type": "SOLID"
+                        },
+                        "borderColor": {
+                            "color": "#2B3747",
+                            "type": "SOLID"
+                        },
+                        "borderRadius": 6,
+                        "borderWidth": 1,
+                        "height": 67,
+                        "locked": false,
+                        "visible": true,
+                        "width": 202,
+                        "x": 364,
+                        "y": 175
+                    },
+                    "id": 41,
+                    "macros": {
+                    },
+                    "name": "BEST LAP tile",
+                    "plugins": [
+                    ],
+                    "type": "Rectangle.qml"
+                },
+                {
+                    "actions": {
+                    },
+                    "binding": {
+                    },
+                    "borderStyle": {
+                        "allBorders": 0,
+                        "allCornerRadius": 0,
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "bordersBottom": 0,
+                        "bordersLeft": 0,
+                        "bordersRight": 0,
+                        "bordersTop": 0,
+                        "radiusBottomLeft": 0,
+                        "radiusBottomRight": 0,
+                        "radiusTopLeft": 0,
+                        "radiusTopRight": 0
+                    },
+                    "children": [
+                    ],
+                    "effect": {
+                        "blinkDelay": 250,
+                        "blinkEnabled": false,
+                        "blurRadius": 0,
+                        "gravitySensorEnabled": false,
+                        "opacity": 100,
+                        "outerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#00000000",
+                                "type": "SOLID"
+                            },
+                            "depth": 0,
+                            "direction": 0
+                        },
+                        "rotation": 0
+                    },
+                    "general": {
+                        "backgroundColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderRadius": 0,
+                        "borderWidth": 0,
+                        "height": 17,
+                        "locked": false,
+                        "visible": true,
+                        "width": 196,
+                        "x": 367,
+                        "y": 179
+                    },
+                    "id": 42,
+                    "macros": {
+                    },
+                    "name": "BEST LAP label",
+                    "plugins": [
+                    ],
+                    "text": {
+                        "fontColor": {
+                            "color": "#A1AFBF",
+                            "type": "SOLID"
+                        },
+                        "fontFamily": "Manrope3",
+                        "fontSize": 14,
+                        "fontWeight": 800,
+                        "horizontalAlignment": "AlignCenter",
+                        "paddingBottom": 0,
+                        "paddingLeft": 0,
+                        "paddingRight": 0,
+                        "paddingTop": 0,
+                        "text": "BEST LAP",
+                        "verticalAlignment": "AlignCenter",
+                        "wrapText": false
+                    },
+                    "textEffect": {
+                        "shadowBlur": 0,
+                        "shadowColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "shadowDepth": 0,
+                        "shadowDirection": 0
+                    },
+                    "type": "Text.qml"
+                },
+                {
+                    "actions": {
+                    },
+                    "binding": {
+                        "text.text": {
+                            "methods": [
+                                "Telemetry.get(\"v1/gameData/BestLapTime\").value",
+                                "((r)=>{if(!(r!==null && r!==undefined && r!==\"\" && isFinite(Number(r))) || Number(r)<=0 || Number(r)>35999) return \"--:--.---\"; var t=Math.round(Number(r)*1000), m=Math.floor(t/60000), s=Math.floor(t/1000)%60, ms=t%1000; return String(m)+\":\"+(\"0\"+s).slice(-2)+\".\"+(\"00\"+ms).slice(-3);})(_result)"
+                            ],
+                            "type": "METHOD_CHAINING"
+                        }
+                    },
+                    "borderStyle": {
+                        "allBorders": 0,
+                        "allCornerRadius": 0,
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "bordersBottom": 0,
+                        "bordersLeft": 0,
+                        "bordersRight": 0,
+                        "bordersTop": 0,
+                        "radiusBottomLeft": 0,
+                        "radiusBottomRight": 0,
+                        "radiusTopLeft": 0,
+                        "radiusTopRight": 0
+                    },
+                    "children": [
+                    ],
+                    "effect": {
+                        "blinkDelay": 250,
+                        "blinkEnabled": false,
+                        "blurRadius": 0,
+                        "gravitySensorEnabled": false,
+                        "opacity": 100,
+                        "outerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#00000000",
+                                "type": "SOLID"
+                            },
+                            "depth": 0,
+                            "direction": 0
+                        },
+                        "rotation": 0
+                    },
+                    "general": {
+                        "backgroundColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderRadius": 0,
+                        "borderWidth": 0,
+                        "height": 41,
+                        "locked": false,
+                        "visible": true,
+                        "width": 196,
+                        "x": 367,
+                        "y": 197
+                    },
+                    "id": 43,
+                    "macros": {
+                    },
+                    "name": "BEST LAP value",
+                    "plugins": [
+                    ],
+                    "text": {
+                        "fontColor": {
+                            "color": "#C9A6FF",
+                            "type": "SOLID"
+                        },
+                        "fontFamily": "Manrope3",
+                        "fontSize": 28,
+                        "fontWeight": 700,
+                        "horizontalAlignment": "AlignCenter",
+                        "paddingBottom": 0,
+                        "paddingLeft": 0,
+                        "paddingRight": 0,
+                        "paddingTop": 0,
+                        "text": "--:--.---",
+                        "verticalAlignment": "AlignCenter",
+                        "wrapText": false
+                    },
+                    "textEffect": {
+                        "shadowBlur": 0,
+                        "shadowColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "shadowDepth": 0,
+                        "shadowDirection": 0
+                    },
+                    "type": "Text.qml"
+                },
+                {
+                    "actions": {
+                    },
+                    "binding": {
+                    },
+                    "borderStyle": {
+                        "allBorders": 1,
+                        "allCornerRadius": 6,
+                        "borderColor": {
+                            "color": "#2B3747",
+                            "type": "SOLID"
+                        },
+                        "bordersBottom": 1,
+                        "bordersLeft": 1,
+                        "bordersRight": 1,
+                        "bordersTop": 1,
+                        "radiusBottomLeft": 6,
+                        "radiusBottomRight": 6,
+                        "radiusTopLeft": 6,
+                        "radiusTopRight": 6
+                    },
+                    "children": [
+                    ],
+                    "effect": {
+                        "blinkDelay": 250,
+                        "blinkEnabled": false,
+                        "blurRadius": 0,
+                        "gravitySensorEnabled": false,
+                        "innerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#FFFFFF",
+                                "type": "SOLID"
+                            },
+                            "size": 0
+                        },
+                        "opacity": 100,
+                        "outerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#00000000",
+                                "type": "SOLID"
+                            },
+                            "depth": 0,
+                            "direction": 0
+                        },
+                        "rotation": 0
+                    },
+                    "general": {
+                        "backgroundColor": {
+                            "color": "#151D28",
+                            "type": "SOLID"
+                        },
+                        "borderColor": {
+                            "color": "#2B3747",
+                            "type": "SOLID"
+                        },
+                        "borderRadius": 6,
+                        "borderWidth": 1,
+                        "height": 67,
+                        "locked": false,
+                        "visible": true,
+                        "width": 202,
+                        "x": 572,
+                        "y": 175
+                    },
+                    "id": 44,
+                    "macros": {
+                    },
+                    "name": "LAST LAP tile",
+                    "plugins": [
+                    ],
+                    "type": "Rectangle.qml"
+                },
+                {
+                    "actions": {
+                    },
+                    "binding": {
+                    },
+                    "borderStyle": {
+                        "allBorders": 0,
+                        "allCornerRadius": 0,
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "bordersBottom": 0,
+                        "bordersLeft": 0,
+                        "bordersRight": 0,
+                        "bordersTop": 0,
+                        "radiusBottomLeft": 0,
+                        "radiusBottomRight": 0,
+                        "radiusTopLeft": 0,
+                        "radiusTopRight": 0
+                    },
+                    "children": [
+                    ],
+                    "effect": {
+                        "blinkDelay": 250,
+                        "blinkEnabled": false,
+                        "blurRadius": 0,
+                        "gravitySensorEnabled": false,
+                        "opacity": 100,
+                        "outerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#00000000",
+                                "type": "SOLID"
+                            },
+                            "depth": 0,
+                            "direction": 0
+                        },
+                        "rotation": 0
+                    },
+                    "general": {
+                        "backgroundColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderRadius": 0,
+                        "borderWidth": 0,
+                        "height": 17,
+                        "locked": false,
+                        "visible": true,
+                        "width": 196,
+                        "x": 575,
+                        "y": 179
+                    },
+                    "id": 45,
+                    "macros": {
+                    },
+                    "name": "LAST LAP label",
+                    "plugins": [
+                    ],
+                    "text": {
+                        "fontColor": {
+                            "color": "#A1AFBF",
+                            "type": "SOLID"
+                        },
+                        "fontFamily": "Manrope3",
+                        "fontSize": 14,
+                        "fontWeight": 800,
+                        "horizontalAlignment": "AlignCenter",
+                        "paddingBottom": 0,
+                        "paddingLeft": 0,
+                        "paddingRight": 0,
+                        "paddingTop": 0,
+                        "text": "LAST LAP",
+                        "verticalAlignment": "AlignCenter",
+                        "wrapText": false
+                    },
+                    "textEffect": {
+                        "shadowBlur": 0,
+                        "shadowColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "shadowDepth": 0,
+                        "shadowDirection": 0
+                    },
+                    "type": "Text.qml"
+                },
+                {
+                    "actions": {
+                    },
+                    "binding": {
+                        "text.text": {
+                            "methods": [
+                                "Telemetry.get(\"v1/gameData/LastLapTime\").value",
+                                "((r)=>{if(!(r!==null && r!==undefined && r!==\"\" && isFinite(Number(r))) || Number(r)<=0 || Number(r)>35999) return \"--:--.---\"; var t=Math.round(Number(r)*1000), m=Math.floor(t/60000), s=Math.floor(t/1000)%60, ms=t%1000; return String(m)+\":\"+(\"0\"+s).slice(-2)+\".\"+(\"00\"+ms).slice(-3);})(_result)"
+                            ],
+                            "type": "METHOD_CHAINING"
+                        }
+                    },
+                    "borderStyle": {
+                        "allBorders": 0,
+                        "allCornerRadius": 0,
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "bordersBottom": 0,
+                        "bordersLeft": 0,
+                        "bordersRight": 0,
+                        "bordersTop": 0,
+                        "radiusBottomLeft": 0,
+                        "radiusBottomRight": 0,
+                        "radiusTopLeft": 0,
+                        "radiusTopRight": 0
+                    },
+                    "children": [
+                    ],
+                    "effect": {
+                        "blinkDelay": 250,
+                        "blinkEnabled": false,
+                        "blurRadius": 0,
+                        "gravitySensorEnabled": false,
+                        "opacity": 100,
+                        "outerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#00000000",
+                                "type": "SOLID"
+                            },
+                            "depth": 0,
+                            "direction": 0
+                        },
+                        "rotation": 0
+                    },
+                    "general": {
+                        "backgroundColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderRadius": 0,
+                        "borderWidth": 0,
+                        "height": 41,
+                        "locked": false,
+                        "visible": true,
+                        "width": 196,
+                        "x": 575,
+                        "y": 197
+                    },
+                    "id": 46,
+                    "macros": {
+                    },
+                    "name": "LAST LAP value",
+                    "plugins": [
+                    ],
+                    "text": {
+                        "fontColor": {
+                            "color": "#F5F7FA",
+                            "type": "SOLID"
+                        },
+                        "fontFamily": "Manrope3",
+                        "fontSize": 28,
+                        "fontWeight": 700,
+                        "horizontalAlignment": "AlignCenter",
+                        "paddingBottom": 0,
+                        "paddingLeft": 0,
+                        "paddingRight": 0,
+                        "paddingTop": 0,
+                        "text": "--:--.---",
+                        "verticalAlignment": "AlignCenter",
+                        "wrapText": false
+                    },
+                    "textEffect": {
+                        "shadowBlur": 0,
+                        "shadowColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "shadowDepth": 0,
+                        "shadowDirection": 0
+                    },
+                    "type": "Text.qml"
+                },
+                {
+                    "actions": {
+                    },
+                    "binding": {
+                        "text.text": {
+                            "methods": [
+                                "Telemetry.get(\"v1/gameData/ERSPercent\").value",
+                                "(function(r){var m=0;try{m=Number(Telemetry.get(\"v1/gameData/OvertakeActivationDistance\").value)||0;}catch(e){};var n=Number(r);if(r===null||r===undefined||r===\"\"||!isFinite(n)||n<0||n>100)return \"\";return (m&128)?((m&4)?\"ERS \"+n.toFixed(0)+\"%\":\"\"):(n>0?\"ERS \"+n.toFixed(0)+\"%\":\"\");})(_result)"
+                            ],
+                            "type": "METHOD_CHAINING"
+                        }
+                    },
+                    "borderStyle": {
+                        "allBorders": 0,
+                        "allCornerRadius": 0,
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "bordersBottom": 0,
+                        "bordersLeft": 0,
+                        "bordersRight": 0,
+                        "bordersTop": 0,
+                        "radiusBottomLeft": 0,
+                        "radiusBottomRight": 0,
+                        "radiusTopLeft": 0,
+                        "radiusTopRight": 0
+                    },
+                    "children": [
+                    ],
+                    "effect": {
+                        "blinkDelay": 250,
+                        "blinkEnabled": false,
+                        "blurRadius": 0,
+                        "gravitySensorEnabled": false,
+                        "opacity": 100,
+                        "outerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#00000000",
+                                "type": "SOLID"
+                            },
+                            "depth": 0,
+                            "direction": 0
+                        },
+                        "rotation": 0
+                    },
+                    "general": {
+                        "backgroundColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderRadius": 0,
+                        "borderWidth": 0,
+                        "height": 16,
+                        "locked": false,
+                        "visible": true,
+                        "width": 70,
+                        "x": 12,
+                        "y": 150
+                    },
+                    "id": 47,
+                    "macros": {
+                    },
+                    "name": "ERS energy (when reported)",
+                    "plugins": [
+                    ],
+                    "text": {
+                        "fontColor": {
+                            "color": "#65E4A1",
+                            "type": "SOLID"
+                        },
+                        "fontFamily": "Manrope3",
+                        "fontSize": 11,
+                        "fontWeight": 800,
+                        "horizontalAlignment": "AlignCenter",
+                        "paddingBottom": 0,
+                        "paddingLeft": 0,
+                        "paddingRight": 0,
+                        "paddingTop": 0,
+                        "text": "",
+                        "verticalAlignment": "AlignCenter",
+                        "wrapText": false
+                    },
+                    "textEffect": {
+                        "shadowBlur": 0,
+                        "shadowColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "shadowDepth": 0,
+                        "shadowDirection": 0
+                    },
+                    "type": "Text.qml"
+                },
+                {
+                    "actions": {
+                    },
+                    "binding": {
+                        "text.text": {
+                            "methods": [
+                                "Telemetry.get(\"v1/gameData/OvertakeActive\").value",
+                                "((r)=>{return (r===true || r===1 || r===\"1\" || String(r).toLowerCase()===\"true\") ? \"OVERTAKE ON\" : \"\";})(_result)"
+                            ],
+                            "type": "METHOD_CHAINING"
+                        }
+                    },
+                    "borderStyle": {
+                        "allBorders": 0,
+                        "allCornerRadius": 0,
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "bordersBottom": 0,
+                        "bordersLeft": 0,
+                        "bordersRight": 0,
+                        "bordersTop": 0,
+                        "radiusBottomLeft": 0,
+                        "radiusBottomRight": 0,
+                        "radiusTopLeft": 0,
+                        "radiusTopRight": 0
+                    },
+                    "children": [
+                    ],
+                    "effect": {
+                        "blinkDelay": 250,
+                        "blinkEnabled": false,
+                        "blurRadius": 0,
+                        "gravitySensorEnabled": false,
+                        "opacity": 100,
+                        "outerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#00000000",
+                                "type": "SOLID"
+                            },
+                            "depth": 0,
+                            "direction": 0
+                        },
+                        "rotation": 0
+                    },
+                    "general": {
+                        "backgroundColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderRadius": 0,
+                        "borderWidth": 0,
+                        "height": 17,
+                        "locked": false,
+                        "visible": true,
+                        "width": 145,
+                        "x": 12,
+                        "y": 133
+                    },
+                    "id": 50,
+                    "macros": {
+                    },
+                    "name": "Overtake active (AZOM)",
+                    "plugins": [
+                    ],
+                    "text": {
+                        "fontColor": {
+                            "color": "#65E4A1",
+                            "type": "SOLID"
+                        },
+                        "fontFamily": "Manrope3",
+                        "fontSize": 14,
+                        "fontWeight": 800,
+                        "horizontalAlignment": "AlignCenter",
+                        "paddingBottom": 0,
+                        "paddingLeft": 0,
+                        "paddingRight": 0,
+                        "paddingTop": 0,
+                        "text": "",
+                        "verticalAlignment": "AlignCenter",
+                        "wrapText": false
+                    },
+                    "textEffect": {
+                        "shadowBlur": 0,
+                        "shadowColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "shadowDepth": 0,
+                        "shadowDirection": 0
+                    },
+                    "type": "Text.qml"
+                },
+                {
+                    "actions": {
+                    },
+                    "binding": {
+                        "text.text": {
+                            "methods": [
+                                "Telemetry.get(\"v1/gameData/DrsState\").value",
+                                "Number(_result)===1?\"DRS OPEN\":\"\""
+                            ],
+                            "type": "METHOD_CHAINING"
+                        }
+                    },
+                    "borderStyle": {
+                        "allBorders": 0,
+                        "allCornerRadius": 0,
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "bordersBottom": 0,
+                        "bordersLeft": 0,
+                        "bordersRight": 0,
+                        "bordersTop": 0,
+                        "radiusBottomLeft": 0,
+                        "radiusBottomRight": 0,
+                        "radiusTopLeft": 0,
+                        "radiusTopRight": 0
+                    },
+                    "children": [
+                    ],
+                    "effect": {
+                        "blinkDelay": 250,
+                        "blinkEnabled": false,
+                        "blurRadius": 0,
+                        "gravitySensorEnabled": false,
+                        "opacity": 100,
+                        "outerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#00000000",
+                                "type": "SOLID"
+                            },
+                            "depth": 0,
+                            "direction": 0
+                        },
+                        "rotation": 0
+                    },
+                    "general": {
+                        "backgroundColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderRadius": 0,
+                        "borderWidth": 0,
+                        "height": 17,
+                        "locked": false,
+                        "visible": true,
+                        "width": 84,
+                        "x": 157,
+                        "y": 133
+                    },
+                    "id": 51,
+                    "macros": {
+                    },
+                    "name": "DRS open",
+                    "plugins": [
+                    ],
+                    "text": {
+                        "fontColor": {
+                            "color": "#65E4A1",
+                            "type": "SOLID"
+                        },
+                        "fontFamily": "Manrope3",
+                        "fontSize": 13,
+                        "fontWeight": 800,
+                        "horizontalAlignment": "AlignCenter",
+                        "paddingBottom": 0,
+                        "paddingLeft": 0,
+                        "paddingRight": 0,
+                        "paddingTop": 0,
+                        "text": "",
+                        "verticalAlignment": "AlignCenter",
+                        "wrapText": false
+                    },
+                    "textEffect": {
+                        "shadowBlur": 0,
+                        "shadowColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "shadowDepth": 0,
+                        "shadowDirection": 0
+                    },
+                    "type": "Text.qml"
+                },
+                {
+                    "actions": {
+                    },
+                    "binding": {
+                        "text.text": {
+                            "methods": [
+                                "Telemetry.get(\"v1/gameData/FrontARB\").value",
+                                "(function(r){var n=Number(r);return n>0&&n<999?\"OTS \"+n.toFixed(0)+\"s\":\"\";})(_result)"
+                            ],
+                            "type": "METHOD_CHAINING"
+                        }
+                    },
+                    "borderStyle": {
+                        "allBorders": 0,
+                        "allCornerRadius": 0,
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "bordersBottom": 0,
+                        "bordersLeft": 0,
+                        "bordersRight": 0,
+                        "bordersTop": 0,
+                        "radiusBottomLeft": 0,
+                        "radiusBottomRight": 0,
+                        "radiusTopLeft": 0,
+                        "radiusTopRight": 0
+                    },
+                    "children": [
+                    ],
+                    "effect": {
+                        "blinkDelay": 250,
+                        "blinkEnabled": false,
+                        "blurRadius": 0,
+                        "gravitySensorEnabled": false,
+                        "opacity": 100,
+                        "outerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#00000000",
+                                "type": "SOLID"
+                            },
+                            "depth": 0,
+                            "direction": 0
+                        },
+                        "rotation": 0
+                    },
+                    "general": {
+                        "backgroundColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderRadius": 0,
+                        "borderWidth": 0,
+                        "height": 16,
+                        "locked": false,
+                        "visible": true,
+                        "width": 78,
+                        "x": 83,
+                        "y": 150
+                    },
+                    "id": 52,
+                    "macros": {
+                    },
+                    "name": "OTS remaining (AZOM FrontARB)",
+                    "plugins": [
+                    ],
+                    "text": {
+                        "fontColor": {
+                            "color": "#65E4A1",
+                            "type": "SOLID"
+                        },
+                        "fontFamily": "Manrope3",
+                        "fontSize": 11,
+                        "fontWeight": 800,
+                        "horizontalAlignment": "AlignCenter",
+                        "paddingBottom": 0,
+                        "paddingLeft": 0,
+                        "paddingRight": 0,
+                        "paddingTop": 0,
+                        "text": "",
+                        "verticalAlignment": "AlignCenter",
+                        "wrapText": false
+                    },
+                    "textEffect": {
+                        "shadowBlur": 0,
+                        "shadowColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "shadowDepth": 0,
+                        "shadowDirection": 0
+                    },
+                    "type": "Text.qml"
+                },
+                {
+                    "actions": {
+                    },
+                    "binding": {
+                        "text.text": {
+                            "methods": [
+                                "Telemetry.get(\"v1/gameData/RearARB\").value",
+                                "(function(r){var n=Number(r);return n>0&&n<999?\"WAIT \"+n.toFixed(0)+\"s\":\"\";})(_result)"
+                            ],
+                            "type": "METHOD_CHAINING"
+                        }
+                    },
+                    "borderStyle": {
+                        "allBorders": 0,
+                        "allCornerRadius": 0,
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "bordersBottom": 0,
+                        "bordersLeft": 0,
+                        "bordersRight": 0,
+                        "bordersTop": 0,
+                        "radiusBottomLeft": 0,
+                        "radiusBottomRight": 0,
+                        "radiusTopLeft": 0,
+                        "radiusTopRight": 0
+                    },
+                    "children": [
+                    ],
+                    "effect": {
+                        "blinkDelay": 250,
+                        "blinkEnabled": false,
+                        "blurRadius": 0,
+                        "gravitySensorEnabled": false,
+                        "opacity": 100,
+                        "outerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#00000000",
+                                "type": "SOLID"
+                            },
+                            "depth": 0,
+                            "direction": 0
+                        },
+                        "rotation": 0
+                    },
+                    "general": {
+                        "backgroundColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderRadius": 0,
+                        "borderWidth": 0,
+                        "height": 16,
+                        "locked": false,
+                        "visible": true,
+                        "width": 79,
+                        "x": 162,
+                        "y": 150
+                    },
+                    "id": 53,
+                    "macros": {
+                    },
+                    "name": "OTS cooldown (AZOM RearARB)",
+                    "plugins": [
+                    ],
+                    "text": {
+                        "fontColor": {
+                            "color": "#FFD366",
+                            "type": "SOLID"
+                        },
+                        "fontFamily": "Manrope3",
+                        "fontSize": 11,
+                        "fontWeight": 800,
+                        "horizontalAlignment": "AlignCenter",
+                        "paddingBottom": 0,
+                        "paddingLeft": 0,
+                        "paddingRight": 0,
+                        "paddingTop": 0,
+                        "text": "",
+                        "verticalAlignment": "AlignCenter",
+                        "wrapText": false
+                    },
+                    "textEffect": {
+                        "shadowBlur": 0,
+                        "shadowColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "shadowDepth": 0,
+                        "shadowDirection": 0
+                    },
+                    "type": "Text.qml"
+                }
+            ],
+            "effect": {
+                "blinkDelay": 250,
+                "blinkEnabled": false,
+                "blurRadius": 0,
+                "gravitySensorEnabled": false,
+                "opacity": 100,
+                "rotation": 0
+            },
+            "general": {
+                "backgroundColor": {
+                    "color": "#FF090D13",
+                    "type": "SOLID"
+                },
+                "borderColor": {
+                    "color": "#00000000",
+                    "type": "SOLID"
+                },
+                "borderRadius": 0,
+                "borderWidth": 0,
+                "height": 248,
+                "locked": false,
+                "visible": true,
+                "width": 780,
+                "x": 0,
+                "y": 0
+            },
+            "guides": [
+            ],
+            "id": 1,
+            "image": {
+                "src": ""
+            },
+            "macros": {
+            },
+            "name": "CS Pro - Race Relative Complete AZOM",
+            "plugins": [
+            ],
+            "type": "Screen.qml"
+        }
+    ],
+    "effect": {
+        "gravitySensorEnabled": false,
+        "rotation": 0
+    },
+    "general": {
+        "backgroundColor": {
+            "color": "#FF090D13",
+            "type": "SOLID"
+        },
+        "borderColor": {
+            "color": "#00000000",
+            "type": "SOLID"
+        },
+        "borderRadius": 0,
+        "borderWidth": 0,
+        "height": 248,
+        "locked": false,
+        "visible": true,
+        "width": 780,
+        "x": 0,
+        "y": 0
+    },
+    "id": 0,
+    "imageResources": [
+    ],
+    "lastModified": 1796048127,
+    "macros": {
+    },
+    "name": "CS Pro - Race Relative Complete AZOM",
+    "plugins": [
+    ],
+    "type": "Window.qml",
+    "version": "1.1.1",
+    "window": {
+        "GUID": "10lyie666rfowsykBOgpdfPFepUPCFiC",
+        "defaultScreenId": 0,
+        "idealDeviceInfos": [
+            {
+                "deviceId": 8,
+                "hardwareVersion": "RS21-W18-HW RGB-DU-V11",
+                "networkId": 1,
+                "productType": "W18 Display"
+            }
+        ]
+    }
+}
