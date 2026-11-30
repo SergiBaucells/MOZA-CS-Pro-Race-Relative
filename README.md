@@ -123,6 +123,22 @@ También se ha comprobado que la configuración se conserva después de reinicia
 
 Otros vehículos, el comportamiento del DRS y las instalaciones desde cero en otros equipos todavía están pendientes de validación independiente.
 
+## ✅ Tested environment / Entorno validado
+
+| Software / Firmware | Tested version |
+|---|---|
+| SimHub | 9.13.8 |
+| AZOM | 1.7.6 |
+| benofficial2 Plugin | 5.1 |
+| MOZA CS Pro Firmware | 1.2.7.12 |
+| MOZA CS Pro Display Firmware | 1.2.7.17 |
+
+These are the versions used during development and testing.
+Other versions may also work but have not been validated.
+
+Estas son las versiones utilizadas durante el desarrollo y las pruebas.
+Otras versiones también podrían funcionar, pero no han sido validadas.
+
 ## 🛠️ Support / Soporte
 
 Found a bug or have a suggestion? Open a GitHub issue.
