@@ -1,52 +1,169 @@
-# MOZA CS Pro — Race Relative Complete AZOM
 
-**v1.0.0 · iRacing · SimHub + AZOM**
+# 🏁 MOZA CS Pro — Race Relative Complete AZOM
+
+![GitHub release](https://img.shields.io/github/v/release/SergiBaucells/MOZA-CS-Pro-Race-Relative)
+![GitHub downloads](https://img.shields.io/github/downloads/SergiBaucells/MOZA-CS-Pro-Race-Relative/total)
+![GitHub stars](https://img.shields.io/github/stars/SergiBaucells/MOZA-CS-Pro-Race-Relative)
+![License](https://img.shields.io/github/license/SergiBaucells/MOZA-CS-Pro-Race-Relative)
+![Free](https://img.shields.io/badge/Price-Free-brightgreen)
+
+**iRacing · SimHub · AZOM · MOZA CS Pro**
 
 [English](#english) | [Español](#español)
 
-[Download v1.0.0 / Descargar v1.0.0](https://github.com/SergiBaucells/MOZA-CS-Pro-Race-Relative/releases/download/v1.0.0/MOZA_CS_Pro_Race_Relative_v1.0.0.zip)
+## 📥 Download / Descarga
 
-![MOZA CS Pro dashboard in iRacing with the Super Formula SF23](moza-cs-pro-sf23.webp)
+[**Download latest release / Descargar última versión**](https://github.com/SergiBaucells/MOZA-CS-Pro-Race-Relative/releases/latest)
+
+![MOZA CS Pro dashboard](https://raw.githubusercontent.com/SergiBaucells/MOZA-CS-Pro-Race-Relative/main/moza-cs-pro-sf23.webp)
 
 ## English
 
-A community dashboard for the integrated screen of the MOZA CS Pro steering wheel, designed for iRacing. Tested by the author in the Ferrari 296 GT3 and Super Formula SF23, including persistence after restarting. Not yet independently tested on other installations.
+A free community dashboard for the integrated screen of the MOZA CS Pro steering wheel, designed for iRacing and powered by SimHub and AZOM.
 
 ### Features
-- Speed, gear, position, current lap, delta, best and last lap.
-- Relative gaps to the cars ahead and behind, with closing/opening trends.
-- Brake bias, TC and ABS, with temporary highlights on adjustment and availability indicators.
-- Overtake / push-to-pass status, remaining time and cooldown where supported; DRS where supported.
-- Pit limiter, race flag indicators and engine temperature warning.
+
+- Live speed, gear, position and current lap.
+- Delta, best lap and last lap times.
+- Relative gaps to the cars ahead and behind.
+- Dynamic CLOSING and OPENING indicators.
+- Brake Bias, Traction Control and ABS.
+- Temporary highlights when changing car settings.
+- Availability indicators for TC and ABS.
+- Overtake / Push to Pass status, remaining time and cooldown.
+- DRS indicator on compatible cars (pending further validation).
+- Pit limiter indicator.
+- Race flag indicators.
+- Engine temperature warning.
 
 ### Requirements
-- MOZA CS Pro with integrated display; Windows and iRacing.
-- [SimHub](https://www.simhubdash.com/download-2/).
-- [AZOM](https://github.com/giantorth/AZOM/releases), with CS Pro dashboard upload and channel mapping support. The author's settings recorded AZOM release 1.7.6 as last seen; the installed version is not independently confirmed.
-- [benofficial2's Official Overlays](https://github.com/fixfactory/bo2-official-overlays/releases) plugin enabled in SimHub for relative gaps, availability flags and push-to-pass timers.
 
-### Download and install
-Download the release ZIP from this repository's **Releases** section and extract it. Follow the [installation and mapping guide](INSTALL_AND_MAPPINGS.md) included in the ZIP. No private device profile is required for the display; the package does not configure personal LEDs or FFB. Keep your own hardware settings.
+- MOZA CS Pro steering wheel with integrated display.
+- Windows.
+- iRacing.
+- [SimHub](https://www.simhubdash.com/download-2/).
+- [AZOM](https://github.com/giantorth/AZOM/releases).
+- [benofficial2's Official Overlays](https://github.com/fixfactory/bo2-official-overlays/releases).
+
+AZOM must support CS Pro dashboard uploads and custom channel mappings.
+
+### Installation
+
+1. Download the latest release ZIP.
+2. Extract its contents.
+3. Install and enable the required SimHub plugins.
+4. Close MOZA Pit House completely.
+5. Upload the `.mzdash` dashboard.
+6. Configure the 13 custom telemetry channel mappings.
+7. Test the dashboard in iRacing.
+
+Follow the complete [installation and mapping guide](INSTALL_AND_MAPPINGS.md).
+
+The package does not overwrite your personal FFB, LED settings or device calibrations.
+
+### Tested vehicles
+
+- Ferrari 296 GT3.
+- Super Formula SF23.
+
+Configuration persistence after restarting has also been verified.
+
+Other vehicles, DRS behaviour and clean installations on other systems have not yet been independently validated.
 
 ## Español
 
-Dashboard comunitario para la pantalla integrada del volante MOZA CS Pro, diseñado para iRacing. Probado por el autor con el Ferrari 296 GT3 y el Super Formula SF23; la configuración se conserva tras reiniciar. Todavía no se ha probado de forma independiente en otras instalaciones.
+Dashboard comunitario gratuito para la pantalla integrada del volante MOZA CS Pro, diseñado para iRacing mediante SimHub y AZOM.
 
 ### Funcionalidades
-- Velocidad, marcha, posición, vuelta actual, delta, mejor y última vuelta.
-- Distancia relativa al coche de delante y de detrás y tendencia de acercamiento/alejamiento.
-- Brake Bias, TC y ABS, con resaltado temporal al ajustar los valores e indicadores de disponibilidad.
-- Estado de Overtake / Push to Pass, temporizador y cooldown en coches compatibles; DRS cuando corresponda.
-- Limitador de boxes, banderas y aviso de temperatura del motor.
+
+- Velocidad, marcha, posición y vuelta actual en tiempo real.
+- Delta, mejor vuelta y última vuelta.
+- Distancia relativa a los coches de delante y detrás.
+- Indicadores dinámicos de acercamiento y alejamiento.
+- Brake Bias, control de tracción y ABS.
+- Resaltado temporal al modificar los ajustes del coche.
+- Indicadores de disponibilidad de TC y ABS.
+- Estado de Overtake / Push to Pass, tiempo restante y cooldown.
+- Indicador DRS en vehículos compatibles (pendiente de validación adicional).
+- Indicador del limitador de boxes.
+- Indicadores de banderas.
+- Aviso de temperatura del motor.
 
 ### Requisitos
-- MOZA CS Pro con pantalla integrada, Windows e iRacing.
+
+- Volante MOZA CS Pro con pantalla integrada.
+- Windows.
+- iRacing.
 - [SimHub](https://www.simhubdash.com/download-2/).
-- [AZOM](https://github.com/giantorth/AZOM/releases) con soporte de carga de dashboards y asignación de canales del CS Pro. En los ajustes del autor consta la versión 1.7.6 como última detectada; no se ha confirmado la versión instalada de forma independiente.
-- Plugin de [benofficial2's Official Overlays](https://github.com/fixfactory/bo2-official-overlays/releases) habilitado en SimHub para los datos relativos, indicadores de disponibilidad y temporizadores de Push to Pass.
+- [AZOM](https://github.com/giantorth/AZOM/releases).
+- [benofficial2's Official Overlays](https://github.com/fixfactory/bo2-official-overlays/releases).
 
-### Descarga e instalación
-Descarga el ZIP de la sección **Releases** de este repositorio y descomprímelo. Sigue la [guía de instalación y asignaciones](INSTALL_AND_MAPPINGS.md) incluida en el ZIP. No hace falta importar un perfil privado del dispositivo para configurar la pantalla; el paquete no modifica los LEDs personales ni el FFB. Conserva tus propios ajustes de hardware.
+AZOM debe ser compatible con la carga de dashboards y la asignación personalizada de canales del CS Pro.
 
-## Credits / Créditos
-Independent community project / Proyecto comunitario independiente. Thanks to the SimHub, AZOM (giantorth) and benofficial2 developers. Dependencies are not redistributed. Not affiliated with MOZA or iRacing. Third-party software and marks remain subject to their respective terms.
+### Instalación
+
+1. Descarga el ZIP de la última versión.
+2. Descomprime su contenido.
+3. Instala y habilita los plugins necesarios de SimHub.
+4. Cierra completamente MOZA Pit House.
+5. Carga el dashboard `.mzdash`.
+6. Configura las 13 asignaciones personalizadas de telemetría.
+7. Comprueba el funcionamiento en iRacing.
+
+Consulta la [guía completa de instalación y asignaciones](INSTALL_AND_MAPPINGS.md).
+
+El paquete no sobrescribe tus ajustes personales de FFB, LEDs ni calibraciones de dispositivos.
+
+### Vehículos probados
+
+- Ferrari 296 GT3.
+- Super Formula SF23.
+
+También se ha comprobado que la configuración se conserva después de reiniciar.
+
+Otros vehículos, el comportamiento del DRS y las instalaciones desde cero en otros equipos todavía están pendientes de validación independiente.
+
+## 🛠️ Support / Soporte
+
+Found a bug or have a suggestion? Open a GitHub issue.
+
+¿Has encontrado algún error o tienes alguna sugerencia? Abre una incidencia en GitHub.
+
+[Report a bug / Notificar un error](https://github.com/SergiBaucells/MOZA-CS-Pro-Race-Relative/issues)
+
+## 🎮 Other projects / Otros proyectos
+
+### iRacing Button Box for SimHub
+
+Free touchscreen button box for iRacing with race controls, pit strategy and live telemetry.
+
+Botonera táctil gratuita para iRacing con controles de carrera, estrategia de boxes y telemetría en tiempo real.
+
+[View project / Ver proyecto](https://github.com/SergiBaucells/iRacing-Button-Box-SimHub)
+
+## 📋 Changelog
+
+[Version history / Historial de versiones](CHANGELOG.md)
+
+## 📄 License / Licencia
+
+The original work in this project is distributed under the [MIT License](https://github.com/SergiBaucells/MOZA-CS-Pro-Race-Relative/blob/main/LICENSE).
+
+El trabajo original de este proyecto se distribuye bajo licencia MIT.
+
+## 🤝 Credits / Créditos
+
+Special thanks to:
+
+- SimHub developers.
+- giantorth — AZOM.
+- benofficial2 — Official Overlays.
+- The sim racing community.
+
+Independent community project. Not affiliated with MOZA Racing or iRacing. Third-party dependencies are not redistributed and remain subject to their respective licenses.
+
+Proyecto comunitario independiente, no afiliado a MOZA Racing ni a iRacing. Las dependencias de terceros no se redistribuyen y conservan sus respectivas licencias.
+
+---
+
+**Enjoy the race! / ¡Nos vemos en pista! 🏁**
